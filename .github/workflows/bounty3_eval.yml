@@ -1,0 +1,92 @@
+name: Bounty 3 Round-4 Comprehensive 3D Loop-Closure + Header-Recovery + 1x Online + Dual-ROS
+
+on:
+  push:
+    branches: [ci/bounty3-eval]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  DEBIAN_FRONTEND: noninteractive
+
+jobs:
+  eval-humble:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    steps:
+      - name: Prepare workspace
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android /opt/hostedtoolcache/CodeQL || true
+          sudo mkdir -p /mnt/b3work/results /mnt/b3work/datasets /mnt/b3work/maps
+          sudo chmod -R 777 /mnt/b3work
+
+      - name: Checkout candidate, baseline, and eval harness
+        run: |
+          git clone --branch fix/libraryf-slam-distortion --single-branch https://github.com/whyokok/lightning-lm-deep-robotics.git /mnt/b3work/ws_cand
+          git clone --branch main --single-branch https://github.com/whyokok/lightning-lm-deep-robotics.git /mnt/b3work/ws_base
+          git clone --branch ci/bounty3-eval --single-branch https://github.com/whyokok/lightning-lm-deep-robotics.git /mnt/b3work/ws_ci
+
+      - name: Build both & run 2-Lap 3D Loop-Closure, Header-Recovery, 1-Core AOS, 1x Online + SaveMap, Localization
+        shell: bash
+        run: |
+          docker run --rm --shm-size=1g -v /mnt/b3work:/work -w /work -e DEBIAN_FRONTEND=noninteractive ros:humble-ros-base-jammy bash -lc '
+            set -euo pipefail
+            exec > >(tee /work/results/humble_all.log) 2>&1
+            rm -f /etc/apt/sources.list.d/ros2*.list /etc/apt/sources.list.d/ros-latest.list
+            echo "debconf debconf/frontend select Noninteractive" | debconf-set-selections
+            apt-get update
+            apt-get install -y curl ca-certificates gnupg sudo lsb-release python3-pip python3-numpy python3-matplotlib python3-scipy unzip util-linux
+            set +u; source /opt/ros/humble/setup.bash; set -u
+            export ROS_DISTRO=humble
+            (cd /work/ws_cand && bash scripts/install_dep.sh)
+            (cd /work/ws_cand && bash scripts/build.sh)
+            (cd /work/ws_base && bash scripts/build.sh)
+            echo "HUMBLE_BUILD_BOTH_OK"
+            ln -sfn /work/datasets /tmp/datasets
+            ln -sfn /work/results /tmp/results
+            ln -sfn /work/maps /tmp/maps
+            python3 /work/ws_ci/ci_eval/run_b3_suite.py
+            ls -lh /work/results
+          '
+
+      - name: Push Humble results & PNGs to ci/bounty3-results
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p /tmp/res_repo && cd /tmp/res_repo
+          git init && git config user.name "whyokok-ci" && git config user.email "whyokok-ci@users.noreply.github.com"
+          cp -r /mnt/b3work/results/* . || true
+          git checkout -b ci/bounty3-results && git add -A && git commit --allow-empty -m "ci: Bounty 3 Round-4 3D loop-closure + header recovery + 1x online results & 5 PNGs"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/whyokok/lightning-lm-deep-robotics.git" ci/bounty3-results:ci/bounty3-results
+
+  verify-foxy:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout candidate
+        run: |
+          sudo mkdir -p /mnt/b3foxy && sudo chmod 777 /mnt/b3foxy
+          git clone --branch fix/libraryf-slam-distortion --single-branch https://github.com/whyokok/lightning-lm-deep-robotics.git /mnt/b3foxy/ws_cand
+
+      - name: Build candidate on ROS 2 Foxy (Ubuntu 20.04)
+        shell: bash
+        run: |
+          docker run --rm -v /mnt/b3foxy:/work -w /work/ws_cand -e DEBIAN_FRONTEND=noninteractive ros:foxy-ros-base-focal bash -lc '
+            set -euo pipefail
+            rm -f /etc/apt/sources.list.d/ros2*.list /etc/apt/sources.list.d/ros-latest.list
+            echo "debconf debconf/frontend select Noninteractive" | debconf-set-selections
+            apt-get update
+            apt-get install -y curl ca-certificates gnupg sudo lsb-release
+            curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key | gpg --dearmor --yes -o /usr/share/keyrings/ros-archive-keyring.gpg
+            echo "deb [arch=amd64 signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu focal main" > /etc/apt/sources.list.d/ros2.list
+            apt-get update
+            set +u; source /opt/ros/foxy/setup.bash; set -u
+            export ROS_DISTRO=foxy
+            bash scripts/install_dep.sh
+            bash scripts/build.sh
+            set +u; source scripts/setup.bash; set -u
+            ros2 pkg executables lightning
+            echo "FOXY_BUILD_AND_EXECUTABLES_OK"
+          '
