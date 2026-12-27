@@ -1,0 +1,9 @@
+Detailed log: /work/ws_base/log/lightning-20261227-123541-16944
+Lightning-LM | Mapping offline | starting | 0 s | Hz (wall): LiDAR 0.0 | IMU 0.0 | LIO 0.0   received 0/0 | LIO updates 0 | keyframes 0 | points 0 / matched 0 | warnings 0 | errors 0
+[INFO] [1798374941.322363291] [rosbag2_storage]: Opened database '/tmp/datasets/gt_2lap_3d_loop/gt_2lap_3d_loop_0.db3' for READ_ONLY.
+ERROR: lidar loop back, dt: -0.03
+ERROR: lidar loop back, dt: -0.03 [85 occurrences]
+Saving map: /tmp/maps/map_base
+map saved: /tmp/maps/map_base
+ERROR: lidar loop back, dt: -0.03 [120 occurrences total]
+Lightning-LM | Mapping offline | stopped | 9 s | Hz (wall): LiDAR 127.7 | IMU 2555.6 | LIO 115.3   received 1264/25300 | LIO updates 1141 | keyframes 193 | points 425 / matched 284 | LIO xyz 22.15 -3.77 0.20 m | warnings 0 | errors 120 | ERROR: lidar loop back, dt: -0.03

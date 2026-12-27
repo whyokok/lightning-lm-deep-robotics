@@ -1,0 +1,8 @@
+Detailed log: /work/ws_cand/log/lightning-20261227-123607-17013
+Lightning-LM | Mapping offline | starting | 0 s | Hz (wall): LiDAR 0.0 | IMU 0.0 | LIO 0.0   received 0/0 | LIO updates 0 | keyframes 0 | points 0 / matched 0 | warnings 0 | errors 0
+[INFO] [1798374967.704926059] [rosbag2_storage]: Opened database '/tmp/datasets/gt_2lap_3d_loop/gt_2lap_3d_loop_0.db3' for READ_ONLY.
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+Saving map: /tmp/maps/map_skip2
+map saved: /tmp/maps/map_skip2
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434) [120 occurrences total]
+Lightning-LM | Mapping offline | stopped | 3 s | Hz (wall): LiDAR 384.0 | IMU 7686.3 | LIO 191.7   received 1264/25300 | LIO updates 631 | keyframes 183 | points 426 / matched 370 | LIO xyz 20.62 0.01 -0.13 m | warnings 120 | errors 0 | WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)

@@ -1,0 +1,1776 @@
+7 12:37:07.553475 17165 laser_mapping.cc:300] delta norm: 0.00689051, 0.243936
+I1227 12:37:07.553550 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 408 Map grid num: 33179 effect num : 371
+I1227 12:37:07.553915 17165 laser_mapping.cc:410] get cloud at 1722373585.705, latest imu: 1722373585.8
+I1227 12:37:07.556767 17165 laser_mapping.cc:300] delta norm: 0.00401546, 0.0948678
+I1227 12:37:07.556851 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 33187 effect num : 383
+I1227 12:37:07.557350 17165 laser_mapping.cc:410] get cloud at 1722373585.805, latest imu: 1722373585.9
+I1227 12:37:07.560988 17165 laser_mapping.cc:300] delta norm: 0.00616723, 0.171297
+I1227 12:37:07.561064 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33199 effect num : 388
+I1227 12:37:07.561410 17165 laser_mapping.cc:410] get cloud at 1722373585.905, latest imu: 1722373586
+I1227 12:37:07.564499 17165 laser_mapping.cc:300] delta norm: 0.00567914, 0.137338
+I1227 12:37:07.564568 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 33212 effect num : 391
+I1227 12:37:07.564572 17165 laser_mapping.cc:372] LIO: create kf 129, state: 12.4921 55.8202 2.28429, kf opt pose:  12.482 55.8078 2.38515, lio pose: 12.4921 55.8202 2.28429, time: 1722373586
+I1227 12:37:07.564599 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.564600 17165 loop_closing.cc:230] lc: get kf 129 candi: 0
+I1227 12:37:07.567737 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.567759 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+W1227 12:37:07.568174 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:07.571264 17165 laser_mapping.cc:300] delta norm: 0.0102857, 0.118115
+I1227 12:37:07.571339 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 429 Map grid num: 33225 effect num : 399
+I1227 12:37:07.571689 17165 laser_mapping.cc:410] get cloud at 1722373586.105, latest imu: 1722373586.2
+I1227 12:37:07.574595 17165 laser_mapping.cc:300] delta norm: 0.00210406, 0.22468
+I1227 12:37:07.574657 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33232 effect num : 400
+I1227 12:37:07.575009 17165 laser_mapping.cc:410] get cloud at 1722373586.205, latest imu: 1722373586.3
+I1227 12:37:07.577839 17165 laser_mapping.cc:300] delta norm: 0.00702034, 0.244078
+I1227 12:37:07.577904 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33239 effect num : 387
+I1227 12:37:07.578238 17165 laser_mapping.cc:410] get cloud at 1722373586.305, latest imu: 1722373586.4
+I1227 12:37:07.580425 17165 laser_mapping.cc:300] delta norm: 0.0070163, 0.111775
+I1227 12:37:07.580516 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 33246 effect num : 378
+I1227 12:37:07.580865 17165 laser_mapping.cc:410] get cloud at 1722373586.405, latest imu: 1722373586.5
+I1227 12:37:07.584266 17165 laser_mapping.cc:300] delta norm: 0.00625949, 0.175421
+I1227 12:37:07.584332 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33256 effect num : 397
+I1227 12:37:07.584656 17165 laser_mapping.cc:410] get cloud at 1722373586.505, latest imu: 1722373586.6
+I1227 12:37:07.588006 17165 laser_mapping.cc:300] delta norm: 0.00707283, 0.141294
+I1227 12:37:07.588069 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 33265 effect num : 380
+I1227 12:37:07.588392 17165 laser_mapping.cc:410] get cloud at 1722373586.605, latest imu: 1722373586.7
+I1227 12:37:07.591189 17165 laser_mapping.cc:300] delta norm: 0.00786011, 0.2148
+I1227 12:37:07.591253 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33277 effect num : 384
+I1227 12:37:07.591571 17165 laser_mapping.cc:410] get cloud at 1722373586.705, latest imu: 1722373586.8
+I1227 12:37:07.593740 17165 laser_mapping.cc:300] delta norm: 0.00347583, 0.249577
+I1227 12:37:07.593802 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 33287 effect num : 384
+I1227 12:37:07.593806 17165 laser_mapping.cc:372] LIO: create kf 130, state: 10.4866 56.4853 2.22304, kf opt pose: 10.4771 56.4744 2.32248, lio pose: 10.4866 56.4853 2.22304, time: 1722373586.8
+I1227 12:37:07.593830 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.593833 17165 loop_closing.cc:230] lc: get kf 130 candi: 0
+I1227 12:37:07.596745 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.596763 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+I1227 12:37:07.597107 17165 laser_mapping.cc:410] get cloud at 1722373586.805, latest imu: 1722373586.9
+I1227 12:37:07.600003 17165 laser_mapping.cc:300] delta norm: 0.00963355, 0.153214
+I1227 12:37:07.600068 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33300 effect num : 397
+I1227 12:37:07.600389 17165 laser_mapping.cc:410] get cloud at 1722373586.905, latest imu: 1722373587
+I1227 12:37:07.603139 17165 laser_mapping.cc:300] delta norm: 0.00483141, 0.186495
+I1227 12:37:07.603199 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 33309 effect num : 387
+W1227 12:37:07.603551 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:07.605675 17165 laser_mapping.cc:300] delta norm: 0.00350042, 0.203936
+I1227 12:37:07.605751 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 33318 effect num : 388
+I1227 12:37:07.606068 17165 laser_mapping.cc:410] get cloud at 1722373587.105, latest imu: 1722373587.2
+I1227 12:37:07.608289 17165 laser_mapping.cc:300] delta norm: 0.00430852, 0.174904
+I1227 12:37:07.608357 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 429 Map grid num: 33330 effect num : 386
+I1227 12:37:07.608668 17165 laser_mapping.cc:410] get cloud at 1722373587.205, latest imu: 1722373587.3
+I1227 12:37:07.611433 17165 laser_mapping.cc:300] delta norm: 0.00272009, 0.200156
+I1227 12:37:07.611496 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 33338 effect num : 386
+I1227 12:37:07.611830 17165 laser_mapping.cc:410] get cloud at 1722373587.305, latest imu: 1722373587.4
+I1227 12:37:07.613982 17165 laser_mapping.cc:300] delta norm: 0.00634107, 0.153967
+I1227 12:37:07.614045 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 33348 effect num : 387
+I1227 12:37:07.614349 17165 laser_mapping.cc:410] get cloud at 1722373587.405, latest imu: 1722373587.5
+I1227 12:37:07.617632 17165 laser_mapping.cc:300] delta norm: 0.0041557, 0.230658
+I1227 12:37:07.617693 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 33361 effect num : 399
+I1227 12:37:07.618016 17165 laser_mapping.cc:410] get cloud at 1722373587.505, latest imu: 1722373587.6
+I1227 12:37:07.620774 17165 laser_mapping.cc:300] delta norm: 0.00126427, 0.185272
+I1227 12:37:07.620831 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33369 effect num : 396
+I1227 12:37:07.620836 17165 laser_mapping.cc:372] LIO: create kf 131, state: 8.47334  57.163   2.161, kf opt pose: 8.46442 57.1537 2.25906, lio pose: 8.47334  57.163   2.161, time: 1722373587.6
+I1227 12:37:07.620857 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.620858 17165 loop_closing.cc:230] lc: get kf 131 candi: 0
+I1227 12:37:07.624048 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.624068 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+I1227 12:37:07.624399 17165 laser_mapping.cc:410] get cloud at 1722373587.605, latest imu: 1722373587.7
+I1227 12:37:07.627326 17165 laser_mapping.cc:300] delta norm: 0.0105324, 0.197242
+I1227 12:37:07.627393 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 33384 effect num : 391
+I1227 12:37:07.627743 17165 laser_mapping.cc:410] get cloud at 1722373587.705, latest imu: 1722373587.8
+I1227 12:37:07.631155 17165 laser_mapping.cc:300] delta norm: 0.00695216, 0.194834
+I1227 12:37:07.631227 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 33392 effect num : 389
+I1227 12:37:07.631551 17165 laser_mapping.cc:410] get cloud at 1722373587.805, latest imu: 1722373587.9
+I1227 12:37:07.634419 17165 laser_mapping.cc:300] delta norm: 0.00180583, 0.158209
+I1227 12:37:07.634491 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33401 effect num : 390
+I1227 12:37:07.634840 17165 laser_mapping.cc:410] get cloud at 1722373587.905, latest imu: 1722373588
+I1227 12:37:07.638273 17165 laser_mapping.cc:300] delta norm: 0.00782337, 0.209846
+I1227 12:37:07.638347 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 33413 effect num : 380
+W1227 12:37:07.638741 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:07.642217 17165 laser_mapping.cc:300] delta norm: 0.00549907, 0.195116
+I1227 12:37:07.642279 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33421 effect num : 389
+I1227 12:37:07.642616 17165 laser_mapping.cc:410] get cloud at 1722373588.105, latest imu: 1722373588.2
+I1227 12:37:07.646000 17165 laser_mapping.cc:300] delta norm: 0.00477472, 0.206014
+I1227 12:37:07.646075 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33433 effect num : 388
+I1227 12:37:07.646411 17165 laser_mapping.cc:410] get cloud at 1722373588.205, latest imu: 1722373588.3
+I1227 12:37:07.649911 17165 laser_mapping.cc:300] delta norm: 0.0126901, 0.103305
+I1227 12:37:07.649988 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 33449 effect num : 384
+I1227 12:37:07.650331 17165 laser_mapping.cc:410] get cloud at 1722373588.305, latest imu: 1722373588.4
+I1227 12:37:07.652596 17165 laser_mapping.cc:300] delta norm: 0.00478586, 0.166762
+I1227 12:37:07.652664 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33461 effect num : 377
+I1227 12:37:07.652668 17165 laser_mapping.cc:372] LIO: create kf 132, state: 6.47335 57.8275 2.08679, kf opt pose: 6.46501 57.8198 2.18343, lio pose: 6.47335 57.8275 2.08679, time: 1722373588.4
+I1227 12:37:07.652693 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.652694 17165 loop_closing.cc:230] lc: get kf 132 candi: 0
+I1227 12:37:07.655683 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.655704 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+I1227 12:37:07.656066 17165 laser_mapping.cc:410] get cloud at 1722373588.405, latest imu: 1722373588.5
+I1227 12:37:07.659675 17165 laser_mapping.cc:300] delta norm: 0.0108619, 0.178544
+I1227 12:37:07.659765 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33471 effect num : 392
+I1227 12:37:07.660115 17165 laser_mapping.cc:410] get cloud at 1722373588.505, latest imu: 1722373588.6
+I1227 12:37:07.663023 17165 laser_mapping.cc:300] delta norm: 0.00825856, 0.184086
+I1227 12:37:07.663098 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33485 effect num : 385
+I1227 12:37:07.663453 17165 laser_mapping.cc:410] get cloud at 1722373588.605, latest imu: 1722373588.7
+I1227 12:37:07.666378 17165 laser_mapping.cc:300] delta norm: 0.00432652, 0.204628
+I1227 12:37:07.666461 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33493 effect num : 378
+I1227 12:37:07.666837 17165 laser_mapping.cc:410] get cloud at 1722373588.705, latest imu: 1722373588.8
+I1227 12:37:07.670266 17165 laser_mapping.cc:300] delta norm: 0.00256751, 0.173075
+I1227 12:37:07.670339 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 33507 effect num : 381
+I1227 12:37:07.670681 17165 laser_mapping.cc:410] get cloud at 1722373588.805, latest imu: 1722373588.9
+I1227 12:37:07.674057 17165 laser_mapping.cc:300] delta norm: 0.000509825, 0.217308
+I1227 12:37:07.674126 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33521 effect num : 381
+I1227 12:37:07.674470 17165 laser_mapping.cc:410] get cloud at 1722373588.905, latest imu: 1722373589
+I1227 12:37:07.677265 17165 laser_mapping.cc:300] delta norm: 0.00489317, 0.156246
+I1227 12:37:07.677336 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33536 effect num : 379
+W1227 12:37:07.677707 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:07.681151 17165 laser_mapping.cc:300] delta norm: 0.00257561, 0.180765
+I1227 12:37:07.681227 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 33550 effect num : 394
+I1227 12:37:07.681582 17165 laser_mapping.cc:410] get cloud at 1722373589.105, latest imu: 1722373589.2
+I1227 12:37:07.684497 17165 laser_mapping.cc:300] delta norm: 0.00394074, 0.210883
+I1227 12:37:07.684578 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33567 effect num : 380
+I1227 12:37:07.684582 17165 laser_mapping.cc:372] LIO: create kf 133, state: 4.48799 58.5011 2.00254, kf opt pose: 4.48026  58.495 2.09785, lio pose: 4.48799 58.5011 2.00254, time: 1722373589.2
+I1227 12:37:07.684608 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.684609 17165 loop_closing.cc:230] lc: get kf 133 candi: 0
+I1227 12:37:07.687574 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.687598 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+I1227 12:37:07.687979 17165 laser_mapping.cc:410] get cloud at 1722373589.205, latest imu: 1722373589.3
+I1227 12:37:07.689754 17165 laser_mapping.cc:300] delta norm: 0.00550659, 0.162569
+I1227 12:37:07.689821 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 33582 effect num : 394
+I1227 12:37:07.690142 17165 laser_mapping.cc:410] get cloud at 1722373589.305, latest imu: 1722373589.4
+I1227 12:37:07.692952 17165 laser_mapping.cc:300] delta norm: 0.00551995, 0.147837
+I1227 12:37:07.693011 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 33590 effect num : 393
+I1227 12:37:07.693329 17165 laser_mapping.cc:410] get cloud at 1722373589.405, latest imu: 1722373589.5
+I1227 12:37:07.695514 17165 laser_mapping.cc:300] delta norm: 0.00375892, 0.18989
+I1227 12:37:07.695582 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 33603 effect num : 386
+I1227 12:37:07.695909 17165 laser_mapping.cc:410] get cloud at 1722373589.505, latest imu: 1722373589.6
+I1227 12:37:07.698050 17165 laser_mapping.cc:300] delta norm: 0.00440072, 0.227725
+I1227 12:37:07.698112 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 33612 effect num : 396
+I1227 12:37:07.698415 17165 laser_mapping.cc:410] get cloud at 1722373589.605, latest imu: 1722373589.7
+I1227 12:37:07.701152 17165 laser_mapping.cc:300] delta norm: 0.00913763, 0.188497
+I1227 12:37:07.701220 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 33625 effect num : 393
+I1227 12:37:07.701560 17165 laser_mapping.cc:410] get cloud at 1722373589.705, latest imu: 1722373589.8
+I1227 12:37:07.703823 17165 laser_mapping.cc:300] delta norm: 0.012088, 0.195282
+I1227 12:37:07.703893 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33640 effect num : 389
+I1227 12:37:07.704227 17165 laser_mapping.cc:410] get cloud at 1722373589.805, latest imu: 1722373589.9
+I1227 12:37:07.706413 17165 laser_mapping.cc:300] delta norm: 0.0119072, 0.192122
+I1227 12:37:07.706493 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 33658 effect num : 384
+I1227 12:37:07.706825 17165 laser_mapping.cc:410] get cloud at 1722373589.905, latest imu: 1722373590
+I1227 12:37:07.709668 17165 laser_mapping.cc:300] delta norm: 0.00517655, 0.208569
+I1227 12:37:07.709753 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 33671 effect num : 392
+I1227 12:37:07.709757 17165 laser_mapping.cc:372] LIO: create kf 134, state: 2.49118 59.1591 1.90233, kf opt pose: 2.48408 59.1546 1.99621, lio pose: 2.49118 59.1591 1.90233, time: 1722373590
+I1227 12:37:07.709781 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.709782 17165 loop_closing.cc:230] lc: get kf 134 candi: 0
+I1227 12:37:07.712760 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.712779 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+W1227 12:37:07.713181 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:07.716140 17165 laser_mapping.cc:300] delta norm: 0.00356966, 0.169469
+I1227 12:37:07.716210 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 33682 effect num : 389
+I1227 12:37:07.716555 17165 laser_mapping.cc:410] get cloud at 1722373590.105, latest imu: 1722373590.2
+I1227 12:37:07.719451 17165 laser_mapping.cc:300] delta norm: 0.00902819, 0.21752
+I1227 12:37:07.719521 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 33699 effect num : 388
+I1227 12:37:07.719879 17165 laser_mapping.cc:410] get cloud at 1722373590.205, latest imu: 1722373590.3
+I1227 12:37:07.722594 17165 laser_mapping.cc:300] delta norm: 0.00353393, 0.159915
+I1227 12:37:07.722658 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 33712 effect num : 385
+I1227 12:37:07.723011 17165 laser_mapping.cc:410] get cloud at 1722373590.305, latest imu: 1722373590.4
+I1227 12:37:07.726383 17165 laser_mapping.cc:300] delta norm: 0.00259128, 0.199984
+I1227 12:37:07.726454 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 33726 effect num : 394
+I1227 12:37:07.726809 17165 laser_mapping.cc:410] get cloud at 1722373590.405, latest imu: 1722373590.5
+I1227 12:37:07.729598 17165 laser_mapping.cc:300] delta norm: 0.00382851, 0.120345
+I1227 12:37:07.729664 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 33736 effect num : 384
+I1227 12:37:07.730023 17165 laser_mapping.cc:410] get cloud at 1722373590.505, latest imu: 1722373590.6
+I1227 12:37:07.732858 17165 laser_mapping.cc:300] delta norm: 0.00617196, 0.213545
+I1227 12:37:07.732933 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33746 effect num : 392
+I1227 12:37:07.733269 17165 laser_mapping.cc:410] get cloud at 1722373590.605, latest imu: 1722373590.7
+I1227 12:37:07.736662 17165 laser_mapping.cc:300] delta norm: 0.010195, 0.220395
+I1227 12:37:07.736753 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33762 effect num : 383
+I1227 12:37:07.737092 17165 laser_mapping.cc:410] get cloud at 1722373590.705, latest imu: 1722373590.8
+I1227 12:37:07.739353 17165 laser_mapping.cc:300] delta norm: 0.00642542, 0.179394
+I1227 12:37:07.739429 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 33781 effect num : 373
+I1227 12:37:07.739434 17165 laser_mapping.cc:372] LIO: create kf 135, state: 0.479593  59.8243  1.81264, kf opt pose: 0.473109  59.8216  1.90508, lio pose: 0.479593  59.8243  1.81264, time: 1722373590.8
+I1227 12:37:07.739485 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.739486 17165 loop_closing.cc:230] lc: get kf 135 candi: 0
+I1227 12:37:07.742501 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.742520 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+I1227 12:37:07.742882 17165 laser_mapping.cc:410] get cloud at 1722373590.805, latest imu: 1722373590.9
+I1227 12:37:07.745769 17165 laser_mapping.cc:300] delta norm: 0.00786695, 0.364739
+I1227 12:37:07.745854 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 33802 effect num : 379
+I1227 12:37:07.746202 17165 laser_mapping.cc:410] get cloud at 1722373590.905, latest imu: 1722373591
+I1227 12:37:07.749073 17165 laser_mapping.cc:300] delta norm: 0.00956976, 0.373037
+I1227 12:37:07.749150 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 33823 effect num : 368
+I1227 12:37:07.749155 17165 laser_mapping.cc:372] LIO: create kf 136, state: -0.0234774    59.9309     1.7978, kf opt pose: -0.029859   59.9285   1.88958, lio pose: -0.0234774    59.9309     1.7978, time: 1722373591
+I1227 12:37:07.749181 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.749182 17165 loop_closing.cc:230] lc: get kf 136 candi: 0
+I1227 12:37:07.752314 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.752334 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+W1227 12:37:07.752760 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:07.755084 17165 laser_mapping.cc:300] delta norm: 0.00414669, 0.505243
+I1227 12:37:07.755153 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 33845 effect num : 372
+I1227 12:37:07.755486 17165 laser_mapping.cc:410] get cloud at 1722373591.105, latest imu: 1722373591.2
+I1227 12:37:07.758322 17165 laser_mapping.cc:300] delta norm: 0.011947, 0.4996
+I1227 12:37:07.758401 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 33875 effect num : 382
+I1227 12:37:07.758405 17165 laser_mapping.cc:372] LIO: create kf 137, state: -0.517325   59.8327   1.80966, kf opt pose: -0.523789   59.8305   1.89977, lio pose: -0.517325   59.8327   1.80966, time: 1722373591.2
+I1227 12:37:07.758431 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.758433 17165 loop_closing.cc:230] lc: get kf 137 candi: 0
+I1227 12:37:07.761432 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.761452 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+I1227 12:37:07.761830 17165 laser_mapping.cc:410] get cloud at 1722373591.205, latest imu: 1722373591.3
+I1227 12:37:07.765489 17165 laser_mapping.cc:300] delta norm: 0.00774673, 0.338311
+I1227 12:37:07.765573 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33891 effect num : 385
+I1227 12:37:07.765947 17165 laser_mapping.cc:410] get cloud at 1722373591.305, latest imu: 1722373591.4
+I1227 12:37:07.768814 17165 laser_mapping.cc:300] delta norm: 0.00756884, 0.214071
+I1227 12:37:07.768890 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 429 Map grid num: 33911 effect num : 392
+I1227 12:37:07.769233 17165 laser_mapping.cc:410] get cloud at 1722373591.405, latest imu: 1722373591.5
+I1227 12:37:07.771472 17165 laser_mapping.cc:300] delta norm: 0.00217766, 0.144017
+I1227 12:37:07.771543 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 33921 effect num : 394
+I1227 12:37:07.771898 17165 laser_mapping.cc:410] get cloud at 1722373591.505, latest imu: 1722373591.6
+I1227 12:37:07.775249 17165 laser_mapping.cc:300] delta norm: 0.00226469, 0.211347
+I1227 12:37:07.775315 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 33933 effect num : 393
+I1227 12:37:07.775643 17165 laser_mapping.cc:410] get cloud at 1722373591.605, latest imu: 1722373591.7
+I1227 12:37:07.779004 17165 laser_mapping.cc:300] delta norm: 0.00703259, 0.194926
+I1227 12:37:07.779109 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 33959 effect num : 383
+I1227 12:37:07.779446 17165 laser_mapping.cc:410] get cloud at 1722373591.705, latest imu: 1722373591.8
+I1227 12:37:07.782895 17165 laser_mapping.cc:300] delta norm: 0.00851485, 0.220015
+I1227 12:37:07.782967 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 33971 effect num : 390
+I1227 12:37:07.783299 17165 laser_mapping.cc:410] get cloud at 1722373591.805, latest imu: 1722373591.9
+I1227 12:37:07.786700 17165 laser_mapping.cc:300] delta norm: 0.00973585, 0.193291
+I1227 12:37:07.786780 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 429 Map grid num: 33978 effect num : 397
+I1227 12:37:07.787109 17165 laser_mapping.cc:410] get cloud at 1722373591.905, latest imu: 1722373592
+I1227 12:37:07.789284 17165 laser_mapping.cc:300] delta norm: 0.00518731, 0.152054
+I1227 12:37:07.789346 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 33989 effect num : 392
+I1227 12:37:07.789350 17165 laser_mapping.cc:372] LIO: create kf 138, state: -2.51318  59.1701  1.92928, kf opt pose: -2.52031  59.1686  2.01122, lio pose: -2.51318  59.1701  1.92928, time: 1722373592
+I1227 12:37:07.789372 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.789374 17165 loop_closing.cc:230] lc: get kf 138 candi: 0
+I1227 12:37:07.792389 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.792410 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+W1227 12:37:07.792793 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:07.796170 17165 laser_mapping.cc:300] delta norm: 0.00643856, 0.199695
+I1227 12:37:07.796233 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34002 effect num : 379
+I1227 12:37:07.796556 17165 laser_mapping.cc:410] get cloud at 1722373592.105, latest imu: 1722373592.2
+I1227 12:37:07.799362 17165 laser_mapping.cc:300] delta norm: 0.00752543, 0.157217
+I1227 12:37:07.799427 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 430 Map grid num: 34020 effect num : 393
+I1227 12:37:07.799763 17165 laser_mapping.cc:410] get cloud at 1722373592.205, latest imu: 1722373592.3
+I1227 12:37:07.801894 17165 laser_mapping.cc:300] delta norm: 0.00365758, 0.226049
+I1227 12:37:07.801957 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34034 effect num : 377
+I1227 12:37:07.802263 17165 laser_mapping.cc:410] get cloud at 1722373592.305, latest imu: 1722373592.4
+I1227 12:37:07.804921 17165 laser_mapping.cc:300] delta norm: 0.00541079, 0.205296
+I1227 12:37:07.804983 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 415 Map grid num: 34043 effect num : 367
+I1227 12:37:07.805289 17165 laser_mapping.cc:410] get cloud at 1722373592.405, latest imu: 1722373592.5
+I1227 12:37:07.807389 17165 laser_mapping.cc:300] delta norm: 0.00260706, 0.170553
+I1227 12:37:07.807453 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34057 effect num : 383
+I1227 12:37:07.807776 17165 laser_mapping.cc:410] get cloud at 1722373592.505, latest imu: 1722373592.6
+I1227 12:37:07.810606 17165 laser_mapping.cc:300] delta norm: 0.00700681, 0.138348
+I1227 12:37:07.810669 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 34072 effect num : 388
+I1227 12:37:07.811024 17165 laser_mapping.cc:410] get cloud at 1722373592.605, latest imu: 1722373592.7
+I1227 12:37:07.813783 17165 laser_mapping.cc:300] delta norm: 0.00294293, 0.193791
+I1227 12:37:07.813850 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34089 effect num : 389
+I1227 12:37:07.814162 17165 laser_mapping.cc:410] get cloud at 1722373592.705, latest imu: 1722373592.8
+I1227 12:37:07.816920 17165 laser_mapping.cc:300] delta norm: 0.0115118, 0.214029
+I1227 12:37:07.816983 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 34107 effect num : 387
+I1227 12:37:07.816987 17165 laser_mapping.cc:372] LIO: create kf 139, state: -4.50621  58.5008  2.04512, kf opt pose: -4.51401  58.4998  2.11887, lio pose: -4.50621  58.5008  2.04512, time: 1722373592.8
+I1227 12:37:07.817039 17165 loop_closing.cc:258] skip because last loop kf: 119
+I1227 12:37:07.817040 17165 loop_closing.cc:230] lc: get kf 139 candi: 0
+I1227 12:37:07.820083 17165 loop_closing.cc:692] loop outliers: 0/5
+I1227 12:37:07.820103 17165 loop_closing.cc:705] optimize finished, loops: 5/5
+I1227 12:37:07.820436 17165 laser_mapping.cc:410] get cloud at 1722373592.805, latest imu: 1722373592.9
+I1227 12:37:07.822744 17165 laser_mapping.cc:300] delta norm: 0.00205201, 0.130662
+I1227 12:37:07.822813 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34119 effect num : 389
+I1227 12:37:07.823122 17165 laser_mapping.cc:410] get cloud at 1722373592.905, latest imu: 1722373593
+I1227 12:37:07.825958 17165 laser_mapping.cc:300] delta norm: 0.00926787, 0.155733
+I1227 12:37:07.826025 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34134 effect num : 391
+W1227 12:37:07.826375 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:07.829664 17165 laser_mapping.cc:300] delta norm: 0.00579997, 0.187582
+I1227 12:37:07.829746 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 34144 effect num : 391
+I1227 12:37:07.830058 17165 laser_mapping.cc:410] get cloud at 1722373593.105, latest imu: 1722373593.2
+I1227 12:37:07.832813 17165 laser_mapping.cc:300] delta norm: 0.00660973, 0.166522
+I1227 12:37:07.832878 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34166 effect num : 384
+I1227 12:37:07.833190 17165 laser_mapping.cc:410] get cloud at 1722373593.205, latest imu: 1722373593.3
+I1227 12:37:07.835875 17165 laser_mapping.cc:300] delta norm: 0.0108114, 0.177534
+I1227 12:37:07.835940 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 417 Map grid num: 34178 effect num : 365
+I1227 12:37:07.836248 17165 laser_mapping.cc:410] get cloud at 1722373593.305, latest imu: 1722373593.4
+I1227 12:37:07.839592 17165 laser_mapping.cc:300] delta norm: 0.00437023, 0.188192
+I1227 12:37:07.839655 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34183 effect num : 398
+I1227 12:37:07.839982 17165 laser_mapping.cc:410] get cloud at 1722373593.405, latest imu: 1722373593.5
+I1227 12:37:07.843298 17165 laser_mapping.cc:300] delta norm: 0.00262192, 0.203362
+I1227 12:37:07.843364 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 34198 effect num : 381
+I1227 12:37:07.843680 17165 laser_mapping.cc:410] get cloud at 1722373593.505, latest imu: 1722373593.6
+I1227 12:37:07.846483 17165 laser_mapping.cc:300] delta norm: 0.00396718, 0.204514
+I1227 12:37:07.846551 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34207 effect num : 389
+I1227 12:37:07.846555 17165 laser_mapping.cc:372] LIO: create kf 140, state: -6.5153 57.8273 2.14386, kf opt pose: -6.52373  57.8271  2.20934, lio pose: -6.5153 57.8273 2.14386, time: 1722373593.6
+I1227 12:37:07.846583 17165 loop_closing.cc:322] lc candi: 1
+I1227 12:37:07.846585 17165 loop_closing.cc:230] lc: get kf 140 candi: 1
+I1227 12:37:07.846587 17165 loop_closing.cc:350] aligning 52 with 140
+I1227 12:37:07.945292 17165 loop_closing.cc:336] candi 52, 140 s: 2.90524
+I1227 12:37:07.945313 17165 loop_closing.cc:343] success: 1/1
+I1227 12:37:07.958910 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:07.958940 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:07.959314 17165 laser_mapping.cc:410] get cloud at 1722373593.605, latest imu: 1722373593.7
+I1227 12:37:07.962410 17165 laser_mapping.cc:300] delta norm: 0.00476088, 0.226617
+I1227 12:37:07.962483 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 34223 effect num : 373
+I1227 12:37:07.962852 17165 laser_mapping.cc:410] get cloud at 1722373593.705, latest imu: 1722373593.8
+I1227 12:37:07.966261 17165 laser_mapping.cc:300] delta norm: 0.00156168, 0.188787
+I1227 12:37:07.966361 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34233 effect num : 381
+I1227 12:37:07.966697 17165 laser_mapping.cc:410] get cloud at 1722373593.805, latest imu: 1722373593.9
+I1227 12:37:07.970242 17165 laser_mapping.cc:300] delta norm: 0.00488809, 0.252662
+I1227 12:37:07.970314 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 34242 effect num : 388
+I1227 12:37:07.970647 17165 laser_mapping.cc:410] get cloud at 1722373593.905, latest imu: 1722373594
+I1227 12:37:07.974053 17165 laser_mapping.cc:300] delta norm: 0.00443954, 0.173059
+I1227 12:37:07.974126 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34250 effect num : 388
+W1227 12:37:07.974495 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:07.977275 17165 laser_mapping.cc:300] delta norm: 0.00597045, 0.192715
+I1227 12:37:07.977339 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 34260 effect num : 385
+I1227 12:37:07.977658 17165 laser_mapping.cc:410] get cloud at 1722373594.105, latest imu: 1722373594.2
+I1227 12:37:07.980379 17165 laser_mapping.cc:300] delta norm: 0.00722998, 0.167204
+I1227 12:37:07.980443 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 34270 effect num : 388
+I1227 12:37:07.980784 17165 laser_mapping.cc:410] get cloud at 1722373594.205, latest imu: 1722373594.3
+I1227 12:37:07.984210 17165 laser_mapping.cc:300] delta norm: 0.00408218, 0.231304
+I1227 12:37:07.984283 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 34279 effect num : 382
+I1227 12:37:07.984620 17165 laser_mapping.cc:410] get cloud at 1722373594.305, latest imu: 1722373594.4
+I1227 12:37:07.987550 17165 laser_mapping.cc:300] delta norm: 0.00535532, 0.200819
+I1227 12:37:07.987618 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 34289 effect num : 382
+I1227 12:37:07.987622 17165 laser_mapping.cc:372] LIO: create kf 141, state: -8.51726  57.1682   2.2378, kf opt pose: -8.5374 57.1652 2.04652, lio pose: -8.51726  57.1682   2.2378, time: 1722373594.4
+I1227 12:37:07.987648 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:07.987649 17165 loop_closing.cc:230] lc: get kf 141 candi: 0
+I1227 12:37:07.990875 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:07.990896 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:07.991246 17165 laser_mapping.cc:410] get cloud at 1722373594.405, latest imu: 1722373594.5
+I1227 12:37:07.993010 17165 laser_mapping.cc:300] delta norm: 0.00249415, 0.176023
+I1227 12:37:07.993073 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34296 effect num : 393
+I1227 12:37:07.993391 17165 laser_mapping.cc:410] get cloud at 1722373594.505, latest imu: 1722373594.6
+I1227 12:37:07.996119 17165 laser_mapping.cc:300] delta norm: 0.00789176, 0.178734
+I1227 12:37:07.996179 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 34303 effect num : 393
+I1227 12:37:07.996492 17165 laser_mapping.cc:410] get cloud at 1722373594.605, latest imu: 1722373594.7
+I1227 12:37:07.999240 17165 laser_mapping.cc:300] delta norm: 0.00186109, 0.164902
+I1227 12:37:07.999303 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 34314 effect num : 379
+I1227 12:37:07.999612 17165 laser_mapping.cc:410] get cloud at 1722373594.705, latest imu: 1722373594.8
+I1227 12:37:08.001787 17165 laser_mapping.cc:300] delta norm: 0.00497073, 0.15038
+I1227 12:37:08.001855 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 34332 effect num : 390
+I1227 12:37:08.002158 17165 laser_mapping.cc:410] get cloud at 1722373594.805, latest imu: 1722373594.9
+I1227 12:37:08.004331 17165 laser_mapping.cc:300] delta norm: 0.00260239, 0.197565
+I1227 12:37:08.004391 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 34346 effect num : 377
+I1227 12:37:08.004745 17165 laser_mapping.cc:410] get cloud at 1722373594.905, latest imu: 1722373595
+I1227 12:37:08.007483 17165 laser_mapping.cc:300] delta norm: 0.00274397, 0.17926
+I1227 12:37:08.007540 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34355 effect num : 389
+W1227 12:37:08.007928 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.010641 17165 laser_mapping.cc:300] delta norm: 0.00732857, 0.238759
+I1227 12:37:08.010702 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34366 effect num : 381
+I1227 12:37:08.011024 17165 laser_mapping.cc:410] get cloud at 1722373595.105, latest imu: 1722373595.2
+I1227 12:37:08.014398 17165 laser_mapping.cc:300] delta norm: 0.00658779, 0.191172
+I1227 12:37:08.014467 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 34376 effect num : 387
+I1227 12:37:08.014472 17165 laser_mapping.cc:372] LIO: create kf 142, state: -10.5153  56.4959  2.31846, kf opt pose: -10.5365  56.4937  2.10194, lio pose: -10.5153  56.4959  2.31846, time: 1722373595.2
+I1227 12:37:08.014499 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.014501 17165 loop_closing.cc:230] lc: get kf 142 candi: 0
+I1227 12:37:08.017782 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.017807 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.018164 17165 laser_mapping.cc:410] get cloud at 1722373595.205, latest imu: 1722373595.3
+I1227 12:37:08.021166 17165 laser_mapping.cc:300] delta norm: 0.0052033, 0.185147
+I1227 12:37:08.021235 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34390 effect num : 381
+I1227 12:37:08.021574 17165 laser_mapping.cc:410] get cloud at 1722373595.305, latest imu: 1722373595.4
+I1227 12:37:08.025002 17165 laser_mapping.cc:300] delta norm: 0.00562001, 0.18865
+I1227 12:37:08.025067 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34397 effect num : 395
+I1227 12:37:08.025393 17165 laser_mapping.cc:410] get cloud at 1722373595.405, latest imu: 1722373595.5
+I1227 12:37:08.028162 17165 laser_mapping.cc:300] delta norm: 0.00582628, 0.166884
+I1227 12:37:08.028227 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34409 effect num : 386
+I1227 12:37:08.028537 17165 laser_mapping.cc:410] get cloud at 1722373595.505, latest imu: 1722373595.6
+I1227 12:37:08.031265 17165 laser_mapping.cc:300] delta norm: 0.0056833, 0.166137
+I1227 12:37:08.031327 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 34418 effect num : 390
+I1227 12:37:08.031636 17165 laser_mapping.cc:410] get cloud at 1722373595.605, latest imu: 1722373595.7
+I1227 12:37:08.034399 17165 laser_mapping.cc:300] delta norm: 0.00577255, 0.180902
+I1227 12:37:08.034457 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34432 effect num : 395
+I1227 12:37:08.034786 17165 laser_mapping.cc:410] get cloud at 1722373595.705, latest imu: 1722373595.8
+I1227 12:37:08.037518 17165 laser_mapping.cc:300] delta norm: 0.00381698, 0.221651
+I1227 12:37:08.037581 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34444 effect num : 386
+I1227 12:37:08.037912 17165 laser_mapping.cc:410] get cloud at 1722373595.805, latest imu: 1722373595.9
+I1227 12:37:08.041334 17165 laser_mapping.cc:300] delta norm: 0.00401152, 0.231948
+I1227 12:37:08.041400 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34455 effect num : 377
+I1227 12:37:08.041731 17165 laser_mapping.cc:410] get cloud at 1722373595.905, latest imu: 1722373596
+I1227 12:37:08.043980 17165 laser_mapping.cc:300] delta norm: 0.00665284, 0.193798
+I1227 12:37:08.044045 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 429 Map grid num: 34471 effect num : 394
+I1227 12:37:08.044049 17165 laser_mapping.cc:372] LIO: create kf 143, state: -12.5185  55.8256  2.40022, kf opt pose: -12.541 55.8243 2.15709, lio pose: -12.5185  55.8256  2.40022, time: 1722373596
+I1227 12:37:08.044097 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.044098 17165 loop_closing.cc:230] lc: get kf 143 candi: 0
+I1227 12:37:08.047438 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.047462 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+W1227 12:37:08.047878 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.050995 17165 laser_mapping.cc:300] delta norm: 0.00542784, 0.18653
+I1227 12:37:08.051062 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 34478 effect num : 387
+I1227 12:37:08.051400 17165 laser_mapping.cc:410] get cloud at 1722373596.105, latest imu: 1722373596.2
+I1227 12:37:08.054306 17165 laser_mapping.cc:300] delta norm: 0.0114682, 0.204154
+I1227 12:37:08.054369 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 34485 effect num : 399
+I1227 12:37:08.054700 17165 laser_mapping.cc:410] get cloud at 1722373596.205, latest imu: 1722373596.3
+I1227 12:37:08.056990 17165 laser_mapping.cc:300] delta norm: 0.00231579, 0.216482
+I1227 12:37:08.057055 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34498 effect num : 376
+I1227 12:37:08.057380 17165 laser_mapping.cc:410] get cloud at 1722373596.305, latest imu: 1722373596.4
+I1227 12:37:08.059620 17165 laser_mapping.cc:300] delta norm: 0.0105602, 0.144369
+I1227 12:37:08.059693 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 34507 effect num : 383
+I1227 12:37:08.060035 17165 laser_mapping.cc:410] get cloud at 1722373596.405, latest imu: 1722373596.5
+I1227 12:37:08.062870 17165 laser_mapping.cc:300] delta norm: 0.0073271, 0.213728
+I1227 12:37:08.062942 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 34520 effect num : 384
+I1227 12:37:08.063269 17165 laser_mapping.cc:410] get cloud at 1722373596.505, latest imu: 1722373596.6
+I1227 12:37:08.065563 17165 laser_mapping.cc:300] delta norm: 0.00739387, 0.178765
+I1227 12:37:08.065632 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34532 effect num : 386
+I1227 12:37:08.065973 17165 laser_mapping.cc:410] get cloud at 1722373596.605, latest imu: 1722373596.7
+I1227 12:37:08.069321 17165 laser_mapping.cc:300] delta norm: 0.00695915, 0.214046
+I1227 12:37:08.069389 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 34543 effect num : 379
+I1227 12:37:08.069741 17165 laser_mapping.cc:410] get cloud at 1722373596.705, latest imu: 1722373596.8
+I1227 12:37:08.072570 17165 laser_mapping.cc:300] delta norm: 0.00983319, 0.180704
+I1227 12:37:08.072643 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 34554 effect num : 387
+I1227 12:37:08.072647 17165 laser_mapping.cc:372] LIO: create kf 144, state: -14.5113  55.1609  2.45678, kf opt pose: -14.5346  55.1604  2.18792, lio pose: -14.5113  55.1609  2.45678, time: 1722373596.8
+I1227 12:37:08.072670 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.072672 17165 loop_closing.cc:230] lc: get kf 144 candi: 0
+I1227 12:37:08.076025 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.076047 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.076406 17165 laser_mapping.cc:410] get cloud at 1722373596.805, latest imu: 1722373596.9
+I1227 12:37:08.079985 17165 laser_mapping.cc:300] delta norm: 0.00707274, 0.346884
+I1227 12:37:08.080067 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34573 effect num : 374
+I1227 12:37:08.080417 17165 laser_mapping.cc:410] get cloud at 1722373596.905, latest imu: 1722373597
+I1227 12:37:08.083832 17165 laser_mapping.cc:300] delta norm: 0.00974361, 0.599187
+I1227 12:37:08.083914 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 34596 effect num : 378
+I1227 12:37:08.083918 17165 laser_mapping.cc:372] LIO: create kf 145, state: -14.9653  54.9345  2.48057, kf opt pose: -14.9889  54.9342   2.2054, lio pose: -14.9653  54.9345  2.48057, time: 1722373597
+I1227 12:37:08.083971 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.083972 17165 loop_closing.cc:230] lc: get kf 145 candi: 0
+I1227 12:37:08.087268 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.087288 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+W1227 12:37:08.087677 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.091084 17165 laser_mapping.cc:300] delta norm: 0.00527123, 0.595021
+I1227 12:37:08.091154 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34609 effect num : 376
+I1227 12:37:08.091487 17165 laser_mapping.cc:410] get cloud at 1722373597.105, latest imu: 1722373597.2
+I1227 12:37:08.094276 17165 laser_mapping.cc:300] delta norm: 0.0102495, 0.588657
+I1227 12:37:08.094342 17165 laser_mapping.cc:313] [ mapping ]: In num: 433 down 420 Map grid num: 34622 effect num : 379
+I1227 12:37:08.094347 17165 laser_mapping.cc:372] LIO: create kf 146, state: -15.2185  54.5563  2.50426, kf opt pose: -15.2426  54.5561  2.22464, lio pose: -15.2185  54.5563  2.50426, time: 1722373597.2
+I1227 12:37:08.094372 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.094373 17165 loop_closing.cc:230] lc: get kf 146 candi: 0
+I1227 12:37:08.097597 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.097617 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.097980 17165 laser_mapping.cc:410] get cloud at 1722373597.205, latest imu: 1722373597.3
+I1227 12:37:08.101459 17165 laser_mapping.cc:300] delta norm: 0.00771754, 0.436681
+I1227 12:37:08.101537 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34641 effect num : 386
+I1227 12:37:08.101897 17165 laser_mapping.cc:410] get cloud at 1722373597.305, latest imu: 1722373597.4
+I1227 12:37:08.105330 17165 laser_mapping.cc:300] delta norm: 0.00745846, 0.182627
+I1227 12:37:08.105400 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 34651 effect num : 391
+I1227 12:37:08.105765 17165 laser_mapping.cc:410] get cloud at 1722373597.405, latest imu: 1722373597.5
+I1227 12:37:08.108085 17165 laser_mapping.cc:300] delta norm: 0.00380839, 0.201791
+I1227 12:37:08.108153 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 429 Map grid num: 34661 effect num : 401
+I1227 12:37:08.108479 17165 laser_mapping.cc:410] get cloud at 1722373597.505, latest imu: 1722373597.6
+I1227 12:37:08.110778 17165 laser_mapping.cc:300] delta norm: 0.00474089, 0.192463
+I1227 12:37:08.110847 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 34675 effect num : 380
+I1227 12:37:08.111171 17165 laser_mapping.cc:410] get cloud at 1722373597.605, latest imu: 1722373597.7
+I1227 12:37:08.113451 17165 laser_mapping.cc:300] delta norm: 0.0128602, 0.248247
+I1227 12:37:08.113510 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 34680 effect num : 382
+I1227 12:37:08.113850 17165 laser_mapping.cc:410] get cloud at 1722373597.705, latest imu: 1722373597.8
+I1227 12:37:08.116686 17165 laser_mapping.cc:300] delta norm: 0.00370118, 0.125356
+I1227 12:37:08.116770 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34689 effect num : 398
+I1227 12:37:08.117091 17165 laser_mapping.cc:410] get cloud at 1722373597.805, latest imu: 1722373597.9
+I1227 12:37:08.119936 17165 laser_mapping.cc:300] delta norm: 0.00273557, 0.229312
+I1227 12:37:08.120004 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 34699 effect num : 385
+I1227 12:37:08.120328 17165 laser_mapping.cc:410] get cloud at 1722373597.905, latest imu: 1722373598
+I1227 12:37:08.123195 17165 laser_mapping.cc:300] delta norm: 0.00734831, 0.222042
+I1227 12:37:08.123260 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 34707 effect num : 388
+W1227 12:37:08.123622 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.126506 17165 laser_mapping.cc:300] delta norm: 0.0035026, 0.192179
+I1227 12:37:08.126571 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34719 effect num : 396
+I1227 12:37:08.126575 17165 laser_mapping.cc:372] LIO: create kf 147, state: -16.1151  52.6101  2.57906, kf opt pose: -16.141   52.61 2.28111, lio pose: -16.1151  52.6101  2.57906, time: 1722373598.1
+I1227 12:37:08.126600 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.126602 17165 loop_closing.cc:230] lc: get kf 147 candi: 0
+I1227 12:37:08.129937 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.129957 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.130295 17165 laser_mapping.cc:410] get cloud at 1722373598.105, latest imu: 1722373598.2
+I1227 12:37:08.133227 17165 laser_mapping.cc:300] delta norm: 0.00378499, 0.182732
+I1227 12:37:08.133294 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34726 effect num : 386
+I1227 12:37:08.133620 17165 laser_mapping.cc:410] get cloud at 1722373598.205, latest imu: 1722373598.3
+I1227 12:37:08.136473 17165 laser_mapping.cc:300] delta norm: 0.00634529, 0.220689
+I1227 12:37:08.136533 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 34735 effect num : 391
+I1227 12:37:08.136868 17165 laser_mapping.cc:410] get cloud at 1722373598.305, latest imu: 1722373598.4
+I1227 12:37:08.139639 17165 laser_mapping.cc:300] delta norm: 0.00285132, 0.210508
+I1227 12:37:08.139705 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34747 effect num : 385
+I1227 12:37:08.140039 17165 laser_mapping.cc:410] get cloud at 1722373598.405, latest imu: 1722373598.5
+I1227 12:37:08.143347 17165 laser_mapping.cc:300] delta norm: 0.00682383, 0.110761
+I1227 12:37:08.143405 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 34755 effect num : 383
+I1227 12:37:08.143740 17165 laser_mapping.cc:410] get cloud at 1722373598.505, latest imu: 1722373598.6
+I1227 12:37:08.146523 17165 laser_mapping.cc:300] delta norm: 0.00364489, 0.216359
+I1227 12:37:08.146587 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34767 effect num : 371
+I1227 12:37:08.146921 17165 laser_mapping.cc:410] get cloud at 1722373598.605, latest imu: 1722373598.7
+I1227 12:37:08.150278 17165 laser_mapping.cc:300] delta norm: 0.00499225, 0.163445
+I1227 12:37:08.150347 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 34775 effect num : 392
+I1227 12:37:08.150657 17165 laser_mapping.cc:410] get cloud at 1722373598.705, latest imu: 1722373598.8
+I1227 12:37:08.153445 17165 laser_mapping.cc:300] delta norm: 0.00327821, 0.19933
+I1227 12:37:08.153504 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34787 effect num : 387
+I1227 12:37:08.153831 17165 laser_mapping.cc:410] get cloud at 1722373598.805, latest imu: 1722373598.9
+I1227 12:37:08.157161 17165 laser_mapping.cc:300] delta norm: 0.00409142, 0.128347
+I1227 12:37:08.157220 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34796 effect num : 397
+I1227 12:37:08.157531 17165 laser_mapping.cc:410] get cloud at 1722373598.905, latest imu: 1722373599
+I1227 12:37:08.160254 17165 laser_mapping.cc:300] delta norm: 0.00598003, 0.214235
+I1227 12:37:08.160318 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 34806 effect num : 377
+I1227 12:37:08.160322 17165 laser_mapping.cc:372] LIO: create kf 148, state: -17.0173  50.6654  2.54504, kf opt pose: -17.0437   50.666  2.22872, lio pose: -17.0173  50.6654  2.54504, time: 1722373599
+I1227 12:37:08.160344 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.160346 17165 loop_closing.cc:230] lc: get kf 148 candi: 0
+I1227 12:37:08.163734 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.163757 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+W1227 12:37:08.164131 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.167616 17165 laser_mapping.cc:300] delta norm: 0.00598915, 0.223033
+I1227 12:37:08.167682 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 34818 effect num : 385
+I1227 12:37:08.168025 17165 laser_mapping.cc:410] get cloud at 1722373599.105, latest imu: 1722373599.2
+I1227 12:37:08.171409 17165 laser_mapping.cc:300] delta norm: 0.00294041, 0.215532
+I1227 12:37:08.171473 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34827 effect num : 386
+I1227 12:37:08.171809 17165 laser_mapping.cc:410] get cloud at 1722373599.205, latest imu: 1722373599.3
+I1227 12:37:08.174618 17165 laser_mapping.cc:300] delta norm: 0.00967201, 0.209638
+I1227 12:37:08.174682 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 34835 effect num : 384
+I1227 12:37:08.175011 17165 laser_mapping.cc:410] get cloud at 1722373599.305, latest imu: 1722373599.4
+I1227 12:37:08.177773 17165 laser_mapping.cc:300] delta norm: 0.00682345, 0.159668
+I1227 12:37:08.177834 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34848 effect num : 386
+I1227 12:37:08.178138 17165 laser_mapping.cc:410] get cloud at 1722373599.405, latest imu: 1722373599.5
+I1227 12:37:08.180922 17165 laser_mapping.cc:300] delta norm: 0.00103349, 0.219045
+I1227 12:37:08.180987 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34856 effect num : 396
+I1227 12:37:08.181294 17165 laser_mapping.cc:410] get cloud at 1722373599.505, latest imu: 1722373599.6
+I1227 12:37:08.184049 17165 laser_mapping.cc:300] delta norm: 0.00538962, 0.141034
+I1227 12:37:08.184111 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34866 effect num : 391
+I1227 12:37:08.184415 17165 laser_mapping.cc:410] get cloud at 1722373599.605, latest imu: 1722373599.7
+I1227 12:37:08.186563 17165 laser_mapping.cc:300] delta norm: 0.00248677, 0.206141
+I1227 12:37:08.186622 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 34878 effect num : 382
+I1227 12:37:08.186941 17165 laser_mapping.cc:410] get cloud at 1722373599.705, latest imu: 1722373599.8
+I1227 12:37:08.189670 17165 laser_mapping.cc:300] delta norm: 0.0026196, 0.190045
+I1227 12:37:08.189751 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 34898 effect num : 388
+I1227 12:37:08.190049 17165 laser_mapping.cc:410] get cloud at 1722373599.805, latest imu: 1722373599.9
+I1227 12:37:08.193370 17165 laser_mapping.cc:300] delta norm: 0.000681306, 0.174491
+I1227 12:37:08.193427 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34908 effect num : 384
+I1227 12:37:08.193431 17165 laser_mapping.cc:372] LIO: create kf 149, state: -17.921 48.7154 2.42148, kf opt pose: -17.9469  48.7171  2.08676, lio pose: -17.921 48.7154 2.42148, time: 1722373599.9
+I1227 12:37:08.193454 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.193454 17165 loop_closing.cc:230] lc: get kf 149 candi: 0
+I1227 12:37:08.196775 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.196795 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.197110 17165 laser_mapping.cc:410] get cloud at 1722373599.905, latest imu: 1722373600
+I1227 12:37:08.199927 17165 laser_mapping.cc:300] delta norm: 0.0124314, 0.230331
+I1227 12:37:08.199994 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 430 Map grid num: 34924 effect num : 387
+W1227 12:37:08.200332 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.203572 17165 laser_mapping.cc:300] delta norm: 0.00611356, 0.182389
+I1227 12:37:08.203639 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 34939 effect num : 380
+I1227 12:37:08.203966 17165 laser_mapping.cc:410] get cloud at 1722373600.105, latest imu: 1722373600.2
+I1227 12:37:08.206214 17165 laser_mapping.cc:300] delta norm: 0.00542096, 0.121144
+I1227 12:37:08.206279 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 34950 effect num : 381
+I1227 12:37:08.206601 17165 laser_mapping.cc:410] get cloud at 1722373600.205, latest imu: 1722373600.3
+I1227 12:37:08.208793 17165 laser_mapping.cc:300] delta norm: 0.00667533, 0.194973
+I1227 12:37:08.208850 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 34962 effect num : 385
+I1227 12:37:08.209149 17165 laser_mapping.cc:410] get cloud at 1722373600.305, latest imu: 1722373600.4
+I1227 12:37:08.211874 17165 laser_mapping.cc:300] delta norm: 0.00824986, 0.173255
+I1227 12:37:08.211932 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 34973 effect num : 392
+I1227 12:37:08.212230 17165 laser_mapping.cc:410] get cloud at 1722373600.405, latest imu: 1722373600.5
+I1227 12:37:08.214955 17165 laser_mapping.cc:300] delta norm: 0.00552217, 0.22198
+I1227 12:37:08.215013 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 34979 effect num : 379
+I1227 12:37:08.215317 17165 laser_mapping.cc:410] get cloud at 1722373600.505, latest imu: 1722373600.6
+I1227 12:37:08.218015 17165 laser_mapping.cc:300] delta norm: 0.00534588, 0.180601
+I1227 12:37:08.218078 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 34990 effect num : 378
+I1227 12:37:08.218379 17165 laser_mapping.cc:410] get cloud at 1722373600.605, latest imu: 1722373600.7
+I1227 12:37:08.220515 17165 laser_mapping.cc:300] delta norm: 0.00511981, 0.190844
+I1227 12:37:08.220572 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 35001 effect num : 385
+I1227 12:37:08.220889 17165 laser_mapping.cc:410] get cloud at 1722373600.705, latest imu: 1722373600.8
+I1227 12:37:08.223611 17165 laser_mapping.cc:300] delta norm: 0.0044235, 0.206667
+I1227 12:37:08.223671 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35017 effect num : 394
+I1227 12:37:08.223675 17165 laser_mapping.cc:372] LIO: create kf 150, state: -18.8132   46.772  2.20451, kf opt pose: -18.8376  46.7751  1.85156, lio pose: -18.8132   46.772  2.20451, time: 1722373600.8
+I1227 12:37:08.223696 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.223698 17165 loop_closing.cc:230] lc: get kf 150 candi: 0
+I1227 12:37:08.227049 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.227068 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.227384 17165 laser_mapping.cc:410] get cloud at 1722373600.805, latest imu: 1722373600.9
+I1227 12:37:08.230785 17165 laser_mapping.cc:300] delta norm: 0.00763324, 0.216433
+I1227 12:37:08.230844 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35026 effect num : 387
+I1227 12:37:08.231158 17165 laser_mapping.cc:410] get cloud at 1722373600.905, latest imu: 1722373601
+I1227 12:37:08.234587 17165 laser_mapping.cc:300] delta norm: 0.00844114, 0.215935
+I1227 12:37:08.234651 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35034 effect num : 387
+W1227 12:37:08.235035 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.237828 17165 laser_mapping.cc:300] delta norm: 0.00258342, 0.162099
+I1227 12:37:08.237893 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35042 effect num : 385
+I1227 12:37:08.238210 17165 laser_mapping.cc:410] get cloud at 1722373601.105, latest imu: 1722373601.2
+I1227 12:37:08.243934 17165 laser_mapping.cc:300] delta norm: 0.0069985, 0.208384
+I1227 12:37:08.244004 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 35057 effect num : 383
+I1227 12:37:08.244338 17165 laser_mapping.cc:410] get cloud at 1722373601.205, latest imu: 1722373601.3
+I1227 12:37:08.246932 17165 laser_mapping.cc:300] delta norm: 0.00465178, 0.166114
+I1227 12:37:08.247008 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 35068 effect num : 385
+I1227 12:37:08.247344 17165 laser_mapping.cc:410] get cloud at 1722373601.305, latest imu: 1722373601.4
+I1227 12:37:08.250871 17165 laser_mapping.cc:300] delta norm: 0.00656577, 0.229898
+I1227 12:37:08.250977 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 35073 effect num : 385
+I1227 12:37:08.251314 17165 laser_mapping.cc:410] get cloud at 1722373601.405, latest imu: 1722373601.5
+I1227 12:37:08.254228 17165 laser_mapping.cc:300] delta norm: 0.00611631, 0.239188
+I1227 12:37:08.254297 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 35084 effect num : 386
+I1227 12:37:08.254624 17165 laser_mapping.cc:410] get cloud at 1722373601.505, latest imu: 1722373601.6
+I1227 12:37:08.258100 17165 laser_mapping.cc:300] delta norm: 0.00601514, 0.237788
+I1227 12:37:08.258168 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35092 effect num : 389
+I1227 12:37:08.258494 17165 laser_mapping.cc:410] get cloud at 1722373601.605, latest imu: 1722373601.7
+I1227 12:37:08.261935 17165 laser_mapping.cc:300] delta norm: 0.00582833, 0.187895
+I1227 12:37:08.262002 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35105 effect num : 391
+I1227 12:37:08.262006 17165 laser_mapping.cc:372] LIO: create kf 151, state: -19.7164  44.8212  1.91173, kf opt pose: -19.7383   44.826   1.5404, lio pose: -19.7164  44.8212  1.91173, time: 1722373601.7
+I1227 12:37:08.262032 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.262033 17165 loop_closing.cc:230] lc: get kf 151 candi: 0
+I1227 12:37:08.265420 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.265443 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.265805 17165 laser_mapping.cc:410] get cloud at 1722373601.705, latest imu: 1722373601.8
+I1227 12:37:08.268211 17165 laser_mapping.cc:300] delta norm: 0.00421888, 0.18384
+I1227 12:37:08.268275 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35113 effect num : 396
+I1227 12:37:08.268596 17165 laser_mapping.cc:410] get cloud at 1722373601.805, latest imu: 1722373601.9
+I1227 12:37:08.271492 17165 laser_mapping.cc:300] delta norm: 0.00625288, 0.217446
+I1227 12:37:08.271553 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 35124 effect num : 387
+I1227 12:37:08.271893 17165 laser_mapping.cc:410] get cloud at 1722373601.905, latest imu: 1722373602
+I1227 12:37:08.275331 17165 laser_mapping.cc:300] delta norm: 0.0063289, 0.15857
+I1227 12:37:08.275395 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 35133 effect num : 396
+W1227 12:37:08.275768 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.278529 17165 laser_mapping.cc:300] delta norm: 0.00551991, 0.177501
+I1227 12:37:08.278589 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 35145 effect num : 380
+I1227 12:37:08.278927 17165 laser_mapping.cc:410] get cloud at 1722373602.105, latest imu: 1722373602.2
+I1227 12:37:08.282351 17165 laser_mapping.cc:300] delta norm: 0.0036625, 0.23934
+I1227 12:37:08.282414 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35154 effect num : 387
+I1227 12:37:08.282745 17165 laser_mapping.cc:410] get cloud at 1722373602.205, latest imu: 1722373602.3
+I1227 12:37:08.285578 17165 laser_mapping.cc:300] delta norm: 0.00552795, 0.232027
+I1227 12:37:08.285640 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 35163 effect num : 396
+I1227 12:37:08.285976 17165 laser_mapping.cc:410] get cloud at 1722373602.305, latest imu: 1722373602.4
+I1227 12:37:08.289287 17165 laser_mapping.cc:300] delta norm: 0.00957533, 0.250139
+I1227 12:37:08.289348 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 35179 effect num : 372
+I1227 12:37:08.289661 17165 laser_mapping.cc:410] get cloud at 1722373602.405, latest imu: 1722373602.5
+I1227 12:37:08.292485 17165 laser_mapping.cc:300] delta norm: 0.0159014, 0.165566
+I1227 12:37:08.292546 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 35186 effect num : 377
+I1227 12:37:08.292900 17165 laser_mapping.cc:410] get cloud at 1722373602.505, latest imu: 1722373602.6
+I1227 12:37:08.295771 17165 laser_mapping.cc:300] delta norm: 0.00510098, 0.230233
+I1227 12:37:08.295835 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 430 Map grid num: 35197 effect num : 385
+I1227 12:37:08.295838 17165 laser_mapping.cc:372] LIO: create kf 152, state: -20.6239  42.8686  1.54929, kf opt pose: -20.6425  42.8753  1.15953, lio pose: -20.6239  42.8686  1.54929, time: 1722373602.6
+I1227 12:37:08.295862 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.295864 17165 loop_closing.cc:230] lc: get kf 152 candi: 0
+I1227 12:37:08.299309 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.299332 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.299681 17165 laser_mapping.cc:410] get cloud at 1722373602.605, latest imu: 1722373602.7
+I1227 12:37:08.302784 17165 laser_mapping.cc:300] delta norm: 0.00808091, 0.20555
+I1227 12:37:08.302848 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35207 effect num : 391
+I1227 12:37:08.303179 17165 laser_mapping.cc:410] get cloud at 1722373602.705, latest imu: 1722373602.8
+I1227 12:37:08.305495 17165 laser_mapping.cc:300] delta norm: 0.00372765, 0.197722
+I1227 12:37:08.305563 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35216 effect num : 382
+I1227 12:37:08.305908 17165 laser_mapping.cc:410] get cloud at 1722373602.805, latest imu: 1722373602.9
+I1227 12:37:08.308755 17165 laser_mapping.cc:300] delta norm: 0.00517598, 0.311573
+I1227 12:37:08.308826 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 35244 effect num : 375
+I1227 12:37:08.309146 17165 laser_mapping.cc:410] get cloud at 1722373602.905, latest imu: 1722373603
+I1227 12:37:08.312593 17165 laser_mapping.cc:300] delta norm: 0.010412, 0.341226
+I1227 12:37:08.312660 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35264 effect num : 374
+I1227 12:37:08.312665 17165 laser_mapping.cc:372] LIO: create kf 153, state: -20.9912  41.9262  1.35457, kf opt pose:  -21.008  41.9339 0.956735, lio pose: -20.9912  41.9262  1.35457, time: 1722373603
+I1227 12:37:08.312692 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.312693 17165 loop_closing.cc:230] lc: get kf 153 candi: 0
+I1227 12:37:08.316231 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.316254 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+W1227 12:37:08.316658 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.320374 17165 laser_mapping.cc:300] delta norm: 0.00618953, 0.376812
+I1227 12:37:08.320446 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 35282 effect num : 377
+I1227 12:37:08.320815 17165 laser_mapping.cc:410] get cloud at 1722373603.105, latest imu: 1722373603.2
+I1227 12:37:08.323728 17165 laser_mapping.cc:300] delta norm: 0.0027337, 0.308793
+I1227 12:37:08.323798 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 429 Map grid num: 35291 effect num : 390
+I1227 12:37:08.324134 17165 laser_mapping.cc:410] get cloud at 1722373603.205, latest imu: 1722373603.3
+I1227 12:37:08.327589 17165 laser_mapping.cc:300] delta norm: 0.00608085, 0.278798
+I1227 12:37:08.327651 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35296 effect num : 379
+I1227 12:37:08.328073 17165 laser_mapping.cc:410] get cloud at 1722373603.305, latest imu: 1722373603.4
+I1227 12:37:08.330384 17165 laser_mapping.cc:300] delta norm: 0.00600796, 0.241194
+I1227 12:37:08.330447 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 35305 effect num : 394
+I1227 12:37:08.330780 17165 laser_mapping.cc:410] get cloud at 1722373603.405, latest imu: 1722373603.5
+I1227 12:37:08.333019 17165 laser_mapping.cc:300] delta norm: 0.0031246, 0.162605
+I1227 12:37:08.333078 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 35319 effect num : 387
+I1227 12:37:08.333110 17165 laser_mapping.cc:372] LIO: create kf 154, state: -21.0237  39.9114 0.917272, kf opt pose: -21.0365  39.9209 0.510961, lio pose: -21.0237  39.9114 0.917272, time: 1722373603.5
+I1227 12:37:08.333135 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.333137 17165 loop_closing.cc:230] lc: get kf 154 candi: 0
+I1227 12:37:08.336596 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.336617 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.336971 17165 laser_mapping.cc:410] get cloud at 1722373603.505, latest imu: 1722373603.6
+I1227 12:37:08.340509 17165 laser_mapping.cc:300] delta norm: 0.00357037, 0.277006
+I1227 12:37:08.340575 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 35336 effect num : 372
+I1227 12:37:08.340930 17165 laser_mapping.cc:410] get cloud at 1722373603.605, latest imu: 1722373603.7
+I1227 12:37:08.344383 17165 laser_mapping.cc:300] delta norm: 0.00381503, 0.142555
+I1227 12:37:08.344448 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 35347 effect num : 387
+I1227 12:37:08.344790 17165 laser_mapping.cc:410] get cloud at 1722373603.705, latest imu: 1722373603.8
+I1227 12:37:08.347713 17165 laser_mapping.cc:300] delta norm: 0.00606511, 0.232042
+I1227 12:37:08.347792 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35354 effect num : 387
+I1227 12:37:08.348112 17165 laser_mapping.cc:410] get cloud at 1722373603.805, latest imu: 1722373603.9
+I1227 12:37:08.350383 17165 laser_mapping.cc:300] delta norm: 0.00989065, 0.131542
+I1227 12:37:08.350443 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35365 effect num : 389
+I1227 12:37:08.350775 17165 laser_mapping.cc:410] get cloud at 1722373603.905, latest imu: 1722373604
+I1227 12:37:08.353552 17165 laser_mapping.cc:300] delta norm: 0.00826568, 0.221737
+I1227 12:37:08.353612 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35385 effect num : 388
+I1227 12:37:08.353617 17165 laser_mapping.cc:372] LIO: create kf 155, state: -21.0367  37.8173 0.702114, kf opt pose:  -21.048  37.8277 0.287216, lio pose: -21.0367  37.8173 0.702114, time: 1722373604
+I1227 12:37:08.353637 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.353639 17165 loop_closing.cc:230] lc: get kf 155 candi: 0
+I1227 12:37:08.357056 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.357076 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+W1227 12:37:08.357455 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.360399 17165 laser_mapping.cc:300] delta norm: 0.00788475, 0.16113
+I1227 12:37:08.360463 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35393 effect num : 374
+I1227 12:37:08.360803 17165 laser_mapping.cc:410] get cloud at 1722373604.105, latest imu: 1722373604.2
+I1227 12:37:08.363772 17165 laser_mapping.cc:300] delta norm: 0.00687524, 0.125344
+I1227 12:37:08.363837 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35405 effect num : 386
+I1227 12:37:08.364156 17165 laser_mapping.cc:410] get cloud at 1722373604.205, latest imu: 1722373604.3
+I1227 12:37:08.366981 17165 laser_mapping.cc:300] delta norm: 0.0105032, 0.236277
+I1227 12:37:08.367043 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35417 effect num : 379
+I1227 12:37:08.367353 17165 laser_mapping.cc:410] get cloud at 1722373604.305, latest imu: 1722373604.4
+I1227 12:37:08.369681 17165 laser_mapping.cc:300] delta norm: 0.00467891, 0.163626
+I1227 12:37:08.369755 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35427 effect num : 389
+I1227 12:37:08.370065 17165 laser_mapping.cc:410] get cloud at 1722373604.405, latest imu: 1722373604.5
+I1227 12:37:08.372306 17165 laser_mapping.cc:300] delta norm: 0.0041, 0.153259
+I1227 12:37:08.372370 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35448 effect num : 383
+I1227 12:37:08.372402 17165 laser_mapping.cc:372] LIO: create kf 156, state: -21.0222  35.7187 0.693918, kf opt pose: -21.0346  35.7292 0.270719, lio pose: -21.0222  35.7187 0.693918, time: 1722373604.5
+I1227 12:37:08.372426 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.372427 17165 loop_closing.cc:230] lc: get kf 156 candi: 0
+I1227 12:37:08.375881 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.375902 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.376222 17165 laser_mapping.cc:410] get cloud at 1722373604.505, latest imu: 1722373604.6
+I1227 12:37:08.379740 17165 laser_mapping.cc:300] delta norm: 0.0048209, 0.191254
+I1227 12:37:08.379805 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35460 effect num : 385
+I1227 12:37:08.380126 17165 laser_mapping.cc:410] get cloud at 1722373604.605, latest imu: 1722373604.7
+I1227 12:37:08.382452 17165 laser_mapping.cc:300] delta norm: 0.00837258, 0.167519
+I1227 12:37:08.382512 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 35466 effect num : 397
+I1227 12:37:08.382840 17165 laser_mapping.cc:410] get cloud at 1722373604.705, latest imu: 1722373604.8
+I1227 12:37:08.386318 17165 laser_mapping.cc:300] delta norm: 0.0100045, 0.197193
+I1227 12:37:08.386379 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 35474 effect num : 387
+I1227 12:37:08.386689 17165 laser_mapping.cc:410] get cloud at 1722373604.805, latest imu: 1722373604.9
+I1227 12:37:08.390120 17165 laser_mapping.cc:300] delta norm: 0.00465783, 0.144655
+I1227 12:37:08.390187 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 35491 effect num : 362
+I1227 12:37:08.390499 17165 laser_mapping.cc:410] get cloud at 1722373604.905, latest imu: 1722373605
+I1227 12:37:08.394019 17165 laser_mapping.cc:300] delta norm: 0.00318214, 0.233833
+I1227 12:37:08.394083 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35500 effect num : 379
+I1227 12:37:08.394086 17165 laser_mapping.cc:372] LIO: create kf 157, state: -21.0264  33.6256 0.669643, kf opt pose: -21.0395  33.6361  0.23795, lio pose: -21.0264  33.6256 0.669643, time: 1722373605
+I1227 12:37:08.394111 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.394114 17165 loop_closing.cc:230] lc: get kf 157 candi: 0
+I1227 12:37:08.397608 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.397630 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+W1227 12:37:08.398020 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.400936 17165 laser_mapping.cc:300] delta norm: 0.00631209, 0.231912
+I1227 12:37:08.400995 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 35509 effect num : 390
+I1227 12:37:08.401309 17165 laser_mapping.cc:410] get cloud at 1722373605.105, latest imu: 1722373605.2
+I1227 12:37:08.404760 17165 laser_mapping.cc:300] delta norm: 0.00589095, 0.179788
+I1227 12:37:08.404821 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 35526 effect num : 376
+I1227 12:37:08.405136 17165 laser_mapping.cc:410] get cloud at 1722373605.205, latest imu: 1722373605.3
+I1227 12:37:08.408027 17165 laser_mapping.cc:300] delta norm: 0.00381875, 0.227484
+I1227 12:37:08.408087 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 429 Map grid num: 35535 effect num : 392
+I1227 12:37:08.408396 17165 laser_mapping.cc:410] get cloud at 1722373605.305, latest imu: 1722373605.4
+I1227 12:37:08.411958 17165 laser_mapping.cc:300] delta norm: 0.00750215, 0.227537
+I1227 12:37:08.412022 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35551 effect num : 388
+I1227 12:37:08.412331 17165 laser_mapping.cc:410] get cloud at 1722373605.405, latest imu: 1722373605.5
+I1227 12:37:08.415865 17165 laser_mapping.cc:300] delta norm: 0.00404649, 0.113779
+I1227 12:37:08.415935 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35561 effect num : 387
+I1227 12:37:08.415966 17165 laser_mapping.cc:372] LIO: create kf 158, state:  -21.026  31.5244 0.664733, kf opt pose: -21.0402   31.535 0.224565, lio pose:  -21.026  31.5244 0.664733, time: 1722373605.5
+I1227 12:37:08.415990 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.415992 17165 loop_closing.cc:230] lc: get kf 158 candi: 0
+I1227 12:37:08.419473 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.419495 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.419855 17165 laser_mapping.cc:410] get cloud at 1722373605.505, latest imu: 1722373605.6
+I1227 12:37:08.423435 17165 laser_mapping.cc:300] delta norm: 0.00181437, 0.22211
+I1227 12:37:08.423496 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 35569 effect num : 389
+I1227 12:37:08.423840 17165 laser_mapping.cc:410] get cloud at 1722373605.605, latest imu: 1722373605.7
+I1227 12:37:08.427392 17165 laser_mapping.cc:300] delta norm: 0.00289454, 0.224204
+I1227 12:37:08.427448 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35578 effect num : 374
+I1227 12:37:08.427789 17165 laser_mapping.cc:410] get cloud at 1722373605.705, latest imu: 1722373605.8
+I1227 12:37:08.431295 17165 laser_mapping.cc:300] delta norm: 0.00164593, 0.210476
+I1227 12:37:08.431352 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 35585 effect num : 388
+I1227 12:37:08.431670 17165 laser_mapping.cc:410] get cloud at 1722373605.805, latest imu: 1722373605.9
+I1227 12:37:08.434525 17165 laser_mapping.cc:300] delta norm: 0.00427639, 0.273355
+I1227 12:37:08.434587 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 35599 effect num : 388
+I1227 12:37:08.434922 17165 laser_mapping.cc:410] get cloud at 1722373605.905, latest imu: 1722373606
+I1227 12:37:08.438367 17165 laser_mapping.cc:300] delta norm: 0.00348414, 0.223942
+I1227 12:37:08.438427 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 35610 effect num : 382
+I1227 12:37:08.438431 17165 laser_mapping.cc:372] LIO: create kf 159, state: -21.0253  29.4249 0.647497, kf opt pose: -21.0403  29.4356 0.198868, lio pose: -21.0253  29.4249 0.647497, time: 1722373606
+I1227 12:37:08.438454 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.438457 17165 loop_closing.cc:230] lc: get kf 159 candi: 0
+I1227 12:37:08.442029 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.442050 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+W1227 12:37:08.442444 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.445462 17165 laser_mapping.cc:300] delta norm: 0.00676032, 0.167848
+I1227 12:37:08.445528 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 35623 effect num : 382
+I1227 12:37:08.445871 17165 laser_mapping.cc:410] get cloud at 1722373606.105, latest imu: 1722373606.2
+I1227 12:37:08.448848 17165 laser_mapping.cc:300] delta norm: 0.00793738, 0.195132
+I1227 12:37:08.448910 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35632 effect num : 391
+I1227 12:37:08.449227 17165 laser_mapping.cc:410] get cloud at 1722373606.205, latest imu: 1722373606.3
+I1227 12:37:08.452798 17165 laser_mapping.cc:300] delta norm: 0.00415916, 0.193493
+I1227 12:37:08.452864 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 430 Map grid num: 35649 effect num : 393
+I1227 12:37:08.453188 17165 laser_mapping.cc:410] get cloud at 1722373606.305, latest imu: 1722373606.4
+I1227 12:37:08.456687 17165 laser_mapping.cc:300] delta norm: 0.00362664, 0.155295
+I1227 12:37:08.456768 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 35667 effect num : 373
+I1227 12:37:08.457098 17165 laser_mapping.cc:410] get cloud at 1722373606.405, latest imu: 1722373606.5
+I1227 12:37:08.459448 17165 laser_mapping.cc:300] delta norm: 0.0058345, 0.197501
+I1227 12:37:08.459520 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 35688 effect num : 379
+I1227 12:37:08.459548 17165 laser_mapping.cc:372] LIO: create kf 160, state: -21.0252  27.3325 0.634701, kf opt pose: -21.0411  27.3433 0.177632, lio pose: -21.0252  27.3325 0.634701, time: 1722373606.5
+I1227 12:37:08.459573 17165 loop_closing.cc:258] skip because last loop kf: 140
+I1227 12:37:08.459575 17165 loop_closing.cc:230] lc: get kf 160 candi: 0
+I1227 12:37:08.463094 17165 loop_closing.cc:692] loop outliers: 0/6
+I1227 12:37:08.463114 17165 loop_closing.cc:705] optimize finished, loops: 6/6
+I1227 12:37:08.463445 17165 laser_mapping.cc:410] get cloud at 1722373606.505, latest imu: 1722373606.6
+I1227 12:37:08.467074 17165 laser_mapping.cc:300] delta norm: 0.00956755, 0.219584
+I1227 12:37:08.467142 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 35693 effect num : 389
+I1227 12:37:08.467466 17165 laser_mapping.cc:410] get cloud at 1722373606.605, latest imu: 1722373606.7
+I1227 12:37:08.470418 17165 laser_mapping.cc:300] delta norm: 0.0101239, 0.179778
+I1227 12:37:08.470484 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35709 effect num : 386
+I1227 12:37:08.470821 17165 laser_mapping.cc:410] get cloud at 1722373606.705, latest imu: 1722373606.8
+I1227 12:37:08.473143 17165 laser_mapping.cc:300] delta norm: 0.00795036, 0.169778
+I1227 12:37:08.473206 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 35727 effect num : 373
+I1227 12:37:08.473520 17165 laser_mapping.cc:410] get cloud at 1722373606.805, latest imu: 1722373606.9
+I1227 12:37:08.477013 17165 laser_mapping.cc:300] delta norm: 0.0106469, 0.176157
+I1227 12:37:08.477077 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35741 effect num : 388
+I1227 12:37:08.477385 17165 laser_mapping.cc:410] get cloud at 1722373606.905, latest imu: 1722373607
+I1227 12:37:08.480245 17165 laser_mapping.cc:300] delta norm: 0.0133705, 0.245523
+I1227 12:37:08.480300 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 35750 effect num : 379
+I1227 12:37:08.480304 17165 laser_mapping.cc:372] LIO: create kf 161, state: -21.0354  25.2198 0.622281, kf opt pose: -21.0523  25.2306  0.15657, lio pose: -21.0354  25.2198 0.622281, time: 1722373607
+I1227 12:37:08.480335 17165 loop_closing.cc:322] lc candi: 1
+I1227 12:37:08.480337 17165 loop_closing.cc:230] lc: get kf 161 candi: 1
+I1227 12:37:08.480340 17165 loop_closing.cc:350] aligning 65 with 161
+I1227 12:37:08.544421 17165 pointcloud_utils.cc:98] VoxelGrid used sparse 64-bit indices: leaf=0.1, input=9114, output=8818
+I1227 12:37:08.554033 17165 pointcloud_utils.cc:98] VoxelGrid used sparse 64-bit indices: leaf=0.05, input=9114, output=8990
+I1227 12:37:08.557170 17165 loop_closing.cc:336] candi 65, 161 s: 3.14091
+I1227 12:37:08.557184 17165 loop_closing.cc:343] success: 1/1
+I1227 12:37:08.572503 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.572532 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+W1227 12:37:08.572963 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.576241 17165 laser_mapping.cc:300] delta norm: 0.00634044, 0.156761
+I1227 12:37:08.576308 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 430 Map grid num: 35762 effect num : 391
+I1227 12:37:08.576651 17165 laser_mapping.cc:410] get cloud at 1722373607.105, latest imu: 1722373607.2
+I1227 12:37:08.579732 17165 laser_mapping.cc:300] delta norm: 0.0026359, 0.196905
+I1227 12:37:08.579802 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35776 effect num : 383
+I1227 12:37:08.580133 17165 laser_mapping.cc:410] get cloud at 1722373607.205, latest imu: 1722373607.3
+I1227 12:37:08.583756 17165 laser_mapping.cc:300] delta norm: 0.00765283, 0.181188
+I1227 12:37:08.583822 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35784 effect num : 373
+I1227 12:37:08.584152 17165 laser_mapping.cc:410] get cloud at 1722373607.305, latest imu: 1722373607.4
+I1227 12:37:08.587251 17165 laser_mapping.cc:300] delta norm: 0.0130682, 0.179049
+I1227 12:37:08.587316 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 35792 effect num : 399
+I1227 12:37:08.587642 17165 laser_mapping.cc:410] get cloud at 1722373607.405, latest imu: 1722373607.5
+I1227 12:37:08.590632 17165 laser_mapping.cc:300] delta norm: 0.00793304, 0.188477
+I1227 12:37:08.590698 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35801 effect num : 391
+I1227 12:37:08.590701 17165 laser_mapping.cc:372] LIO: create kf 162, state: -21.0347  23.1178 0.608472, kf opt pose: -21.0847  23.1266 0.434433, lio pose: -21.0347  23.1178 0.608472, time: 1722373607.5
+I1227 12:37:08.590739 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.590741 17165 loop_closing.cc:230] lc: get kf 162 candi: 0
+I1227 12:37:08.594369 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.594390 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.594751 17165 laser_mapping.cc:410] get cloud at 1722373607.505, latest imu: 1722373607.6
+I1227 12:37:08.597755 17165 laser_mapping.cc:300] delta norm: 0.001296, 0.212645
+I1227 12:37:08.597816 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 35809 effect num : 375
+I1227 12:37:08.598142 17165 laser_mapping.cc:410] get cloud at 1722373607.605, latest imu: 1722373607.7
+I1227 12:37:08.600553 17165 laser_mapping.cc:300] delta norm: 0.00755117, 0.201222
+I1227 12:37:08.600615 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 35827 effect num : 384
+I1227 12:37:08.600952 17165 laser_mapping.cc:410] get cloud at 1722373607.705, latest imu: 1722373607.8
+I1227 12:37:08.604463 17165 laser_mapping.cc:300] delta norm: 0.00412908, 0.24724
+I1227 12:37:08.604527 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 35837 effect num : 384
+I1227 12:37:08.604871 17165 laser_mapping.cc:410] get cloud at 1722373607.805, latest imu: 1722373607.9
+I1227 12:37:08.608438 17165 laser_mapping.cc:300] delta norm: 0.00483083, 0.215074
+I1227 12:37:08.608505 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 35850 effect num : 383
+I1227 12:37:08.608850 17165 laser_mapping.cc:410] get cloud at 1722373607.905, latest imu: 1722373608
+I1227 12:37:08.611985 17165 laser_mapping.cc:300] delta norm: 0.00520553, 0.182425
+I1227 12:37:08.612051 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35859 effect num : 381
+I1227 12:37:08.612054 17165 laser_mapping.cc:372] LIO: create kf 163, state: -21.0329  21.0305 0.593965, kf opt pose: -21.0853  21.0392 0.420399, lio pose: -21.0329  21.0305 0.593965, time: 1722373608
+I1227 12:37:08.612079 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.612082 17165 loop_closing.cc:230] lc: get kf 163 candi: 0
+I1227 12:37:08.615888 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.615916 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+W1227 12:37:08.616322 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.620302 17165 laser_mapping.cc:300] delta norm: 0.00529367, 0.248404
+I1227 12:37:08.620385 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 35872 effect num : 394
+I1227 12:37:08.620757 17165 laser_mapping.cc:410] get cloud at 1722373608.105, latest imu: 1722373608.2
+I1227 12:37:08.624413 17165 laser_mapping.cc:300] delta norm: 0.0059555, 0.169574
+I1227 12:37:08.624478 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35883 effect num : 384
+I1227 12:37:08.624843 17165 laser_mapping.cc:410] get cloud at 1722373608.205, latest imu: 1722373608.3
+I1227 12:37:08.628454 17165 laser_mapping.cc:300] delta norm: 0.00297679, 0.243788
+I1227 12:37:08.628523 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35889 effect num : 386
+I1227 12:37:08.628883 17165 laser_mapping.cc:410] get cloud at 1722373608.305, latest imu: 1722373608.4
+I1227 12:37:08.632544 17165 laser_mapping.cc:300] delta norm: 0.00720082, 0.118947
+I1227 12:37:08.632615 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35905 effect num : 388
+I1227 12:37:08.632977 17165 laser_mapping.cc:410] get cloud at 1722373608.405, latest imu: 1722373608.5
+I1227 12:37:08.635993 17165 laser_mapping.cc:300] delta norm: 0.0112616, 0.217572
+I1227 12:37:08.636066 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 35923 effect num : 384
+I1227 12:37:08.636070 17165 laser_mapping.cc:372] LIO: create kf 164, state: -21.0297  18.9188 0.580275, kf opt pose: -21.0846  18.9276 0.408352, lio pose: -21.0297  18.9188 0.580275, time: 1722373608.5
+I1227 12:37:08.636093 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.636096 17165 loop_closing.cc:230] lc: get kf 164 candi: 0
+I1227 12:37:08.639851 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.639876 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.640230 17165 laser_mapping.cc:410] get cloud at 1722373608.505, latest imu: 1722373608.6
+I1227 12:37:08.643402 17165 laser_mapping.cc:300] delta norm: 0.00785998, 0.193193
+I1227 12:37:08.643467 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 35940 effect num : 373
+I1227 12:37:08.643824 17165 laser_mapping.cc:410] get cloud at 1722373608.605, latest imu: 1722373608.7
+I1227 12:37:08.647429 17165 laser_mapping.cc:300] delta norm: 0.00407377, 0.19396
+I1227 12:37:08.647501 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 35952 effect num : 381
+I1227 12:37:08.647867 17165 laser_mapping.cc:410] get cloud at 1722373608.705, latest imu: 1722373608.8
+I1227 12:37:08.650913 17165 laser_mapping.cc:300] delta norm: 0.00507047, 0.223181
+I1227 12:37:08.650979 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 35964 effect num : 382
+I1227 12:37:08.651314 17165 laser_mapping.cc:410] get cloud at 1722373608.805, latest imu: 1722373608.9
+I1227 12:37:08.654377 17165 laser_mapping.cc:300] delta norm: 0.00817974, 0.205293
+I1227 12:37:08.654448 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 35980 effect num : 374
+I1227 12:37:08.654794 17165 laser_mapping.cc:410] get cloud at 1722373608.905, latest imu: 1722373609
+I1227 12:37:08.657675 17165 laser_mapping.cc:300] delta norm: 0.00610803, 0.177769
+I1227 12:37:08.657752 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 35996 effect num : 379
+I1227 12:37:08.657755 17165 laser_mapping.cc:372] LIO: create kf 165, state: -21.0358  16.8296 0.577751, kf opt pose: -21.0933  16.8383 0.407081, lio pose: -21.0358  16.8296 0.577751, time: 1722373609
+I1227 12:37:08.657780 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.657781 17165 loop_closing.cc:230] lc: get kf 165 candi: 0
+I1227 12:37:08.661485 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.661509 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+W1227 12:37:08.661902 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.665498 17165 laser_mapping.cc:300] delta norm: 0.00703898, 0.269959
+I1227 12:37:08.665560 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 36008 effect num : 374
+I1227 12:37:08.665906 17165 laser_mapping.cc:410] get cloud at 1722373609.105, latest imu: 1722373609.2
+I1227 12:37:08.669500 17165 laser_mapping.cc:300] delta norm: 0.00592114, 0.204948
+I1227 12:37:08.669560 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36021 effect num : 377
+I1227 12:37:08.669901 17165 laser_mapping.cc:410] get cloud at 1722373609.205, latest imu: 1722373609.3
+I1227 12:37:08.673368 17165 laser_mapping.cc:300] delta norm: 0.00203569, 0.181254
+I1227 12:37:08.673429 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36029 effect num : 374
+I1227 12:37:08.673758 17165 laser_mapping.cc:410] get cloud at 1722373609.305, latest imu: 1722373609.4
+I1227 12:37:08.676666 17165 laser_mapping.cc:300] delta norm: 0.00520673, 0.231609
+I1227 12:37:08.676743 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36037 effect num : 376
+I1227 12:37:08.677050 17165 laser_mapping.cc:410] get cloud at 1722373609.405, latest imu: 1722373609.5
+I1227 12:37:08.679307 17165 laser_mapping.cc:300] delta norm: 0.0041417, 0.198898
+I1227 12:37:08.679366 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 36052 effect num : 378
+I1227 12:37:08.679370 17165 laser_mapping.cc:372] LIO: create kf 166, state: -21.0371  14.7262 0.561204, kf opt pose: -21.0971   14.735 0.391861, lio pose: -21.0371  14.7262 0.561204, time: 1722373609.5
+I1227 12:37:08.679390 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.679392 17165 loop_closing.cc:230] lc: get kf 166 candi: 0
+I1227 12:37:08.683169 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.683192 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.683528 17165 laser_mapping.cc:410] get cloud at 1722373609.505, latest imu: 1722373609.6
+I1227 12:37:08.686662 17165 laser_mapping.cc:300] delta norm: 0.00954936, 0.200363
+I1227 12:37:08.686748 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 36070 effect num : 386
+I1227 12:37:08.687074 17165 laser_mapping.cc:410] get cloud at 1722373609.605, latest imu: 1722373609.7
+I1227 12:37:08.689424 17165 laser_mapping.cc:300] delta norm: 0.00161899, 0.212846
+I1227 12:37:08.689484 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36084 effect num : 382
+I1227 12:37:08.689814 17165 laser_mapping.cc:410] get cloud at 1722373609.705, latest imu: 1722373609.8
+I1227 12:37:08.693370 17165 laser_mapping.cc:300] delta norm: 0.0113143, 0.198855
+I1227 12:37:08.693434 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 36095 effect num : 384
+I1227 12:37:08.693768 17165 laser_mapping.cc:410] get cloud at 1722373609.805, latest imu: 1722373609.9
+I1227 12:37:08.697315 17165 laser_mapping.cc:300] delta norm: 0.00443713, 0.16563
+I1227 12:37:08.697376 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 36104 effect num : 387
+I1227 12:37:08.697682 17165 laser_mapping.cc:410] get cloud at 1722373609.905, latest imu: 1722373610
+I1227 12:37:08.701243 17165 laser_mapping.cc:300] delta norm: 0.00938367, 0.163211
+I1227 12:37:08.701303 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36114 effect num : 387
+I1227 12:37:08.701308 17165 laser_mapping.cc:372] LIO: create kf 167, state: -21.0303  12.6188 0.542562, kf opt pose: -21.0927  12.6275 0.374623, lio pose: -21.0303  12.6188 0.542562, time: 1722373610
+I1227 12:37:08.701328 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.701329 17165 loop_closing.cc:230] lc: get kf 167 candi: 0
+I1227 12:37:08.705127 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.705147 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+W1227 12:37:08.705506 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.707803 17165 laser_mapping.cc:300] delta norm: 0.00451864, 0.174129
+I1227 12:37:08.707865 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36125 effect num : 381
+I1227 12:37:08.708170 17165 laser_mapping.cc:410] get cloud at 1722373610.105, latest imu: 1722373610.2
+I1227 12:37:08.711072 17165 laser_mapping.cc:300] delta norm: 0.00543565, 0.221435
+I1227 12:37:08.711128 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 36133 effect num : 392
+I1227 12:37:08.711433 17165 laser_mapping.cc:410] get cloud at 1722373610.205, latest imu: 1722373610.3
+I1227 12:37:08.714915 17165 laser_mapping.cc:300] delta norm: 0.00474051, 0.26928
+I1227 12:37:08.714977 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 36146 effect num : 392
+I1227 12:37:08.715282 17165 laser_mapping.cc:410] get cloud at 1722373610.305, latest imu: 1722373610.4
+I1227 12:37:08.718211 17165 laser_mapping.cc:300] delta norm: 0.00682171, 0.131324
+I1227 12:37:08.718271 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36160 effect num : 374
+I1227 12:37:08.718580 17165 laser_mapping.cc:410] get cloud at 1722373610.405, latest imu: 1722373610.5
+I1227 12:37:08.721515 17165 laser_mapping.cc:300] delta norm: 0.00951087, 0.210213
+I1227 12:37:08.721572 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36166 effect num : 388
+I1227 12:37:08.721575 17165 laser_mapping.cc:372] LIO: create kf 168, state: -21.0334  10.5273 0.526257, kf opt pose: -21.0983   10.536 0.359633, lio pose: -21.0334  10.5273 0.526257, time: 1722373610.5
+I1227 12:37:08.721594 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.721596 17165 loop_closing.cc:230] lc: get kf 168 candi: 0
+I1227 12:37:08.725327 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.725348 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.725666 17165 laser_mapping.cc:410] get cloud at 1722373610.505, latest imu: 1722373610.6
+I1227 12:37:08.728636 17165 laser_mapping.cc:300] delta norm: 0.00363525, 0.200233
+I1227 12:37:08.728691 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36173 effect num : 381
+I1227 12:37:08.729020 17165 laser_mapping.cc:410] get cloud at 1722373610.605, latest imu: 1722373610.7
+I1227 12:37:08.731290 17165 laser_mapping.cc:300] delta norm: 0.00573008, 0.190176
+I1227 12:37:08.731348 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 36184 effect num : 374
+I1227 12:37:08.731650 17165 laser_mapping.cc:410] get cloud at 1722373610.705, latest imu: 1722373610.8
+I1227 12:37:08.735198 17165 laser_mapping.cc:300] delta norm: 0.0115894, 0.176449
+I1227 12:37:08.735260 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36196 effect num : 376
+I1227 12:37:08.735565 17165 laser_mapping.cc:410] get cloud at 1722373610.805, latest imu: 1722373610.9
+I1227 12:37:08.738481 17165 laser_mapping.cc:300] delta norm: 0.0120431, 0.154464
+I1227 12:37:08.738544 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36205 effect num : 371
+I1227 12:37:08.738867 17165 laser_mapping.cc:410] get cloud at 1722373610.905, latest imu: 1722373611
+I1227 12:37:08.742412 17165 laser_mapping.cc:300] delta norm: 0.0080307, 0.222577
+I1227 12:37:08.742477 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 36214 effect num : 382
+I1227 12:37:08.742481 17165 laser_mapping.cc:372] LIO: create kf 169, state: -21.0327  8.42049 0.511948, kf opt pose: -21.1001  8.42918 0.346683, lio pose: -21.0327  8.42049 0.511948, time: 1722373611
+I1227 12:37:08.742502 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.742504 17165 loop_closing.cc:230] lc: get kf 169 candi: 0
+I1227 12:37:08.746445 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.746471 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+W1227 12:37:08.746884 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.750563 17165 laser_mapping.cc:300] delta norm: 0.00947533, 0.206462
+I1227 12:37:08.750634 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 417 Map grid num: 36232 effect num : 377
+I1227 12:37:08.751003 17165 laser_mapping.cc:410] get cloud at 1722373611.105, latest imu: 1722373611.2
+I1227 12:37:08.753517 17165 laser_mapping.cc:300] delta norm: 0.00538093, 0.214604
+I1227 12:37:08.753578 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36239 effect num : 388
+I1227 12:37:08.753923 17165 laser_mapping.cc:410] get cloud at 1722373611.205, latest imu: 1722373611.3
+I1227 12:37:08.756945 17165 laser_mapping.cc:300] delta norm: 0.00519385, 0.218919
+I1227 12:37:08.757009 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 36246 effect num : 392
+I1227 12:37:08.757362 17165 laser_mapping.cc:410] get cloud at 1722373611.305, latest imu: 1722373611.4
+I1227 12:37:08.760914 17165 laser_mapping.cc:300] delta norm: 0.0110042, 0.175416
+I1227 12:37:08.760975 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 36254 effect num : 394
+I1227 12:37:08.761296 17165 laser_mapping.cc:410] get cloud at 1722373611.405, latest imu: 1722373611.5
+I1227 12:37:08.764886 17165 laser_mapping.cc:300] delta norm: 0.00745941, 0.185609
+I1227 12:37:08.764945 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36262 effect num : 373
+I1227 12:37:08.764948 17165 laser_mapping.cc:372] LIO: create kf 170, state: -21.0331  6.32693 0.500972, kf opt pose:  -21.103  6.33562 0.337046, lio pose: -21.0331  6.32693 0.500972, time: 1722373611.5
+I1227 12:37:08.764972 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.764974 17165 loop_closing.cc:230] lc: get kf 170 candi: 0
+I1227 12:37:08.768811 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.768833 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.769170 17165 laser_mapping.cc:410] get cloud at 1722373611.505, latest imu: 1722373611.6
+I1227 12:37:08.771569 17165 laser_mapping.cc:300] delta norm: 0.00501206, 0.157588
+I1227 12:37:08.771631 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36276 effect num : 375
+I1227 12:37:08.771974 17165 laser_mapping.cc:410] get cloud at 1722373611.605, latest imu: 1722373611.7
+I1227 12:37:08.775581 17165 laser_mapping.cc:300] delta norm: 0.0105556, 0.152447
+I1227 12:37:08.775645 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 36281 effect num : 382
+I1227 12:37:08.775990 17165 laser_mapping.cc:410] get cloud at 1722373611.705, latest imu: 1722373611.8
+I1227 12:37:08.779541 17165 laser_mapping.cc:300] delta norm: 0.00645871, 0.179106
+I1227 12:37:08.779603 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36295 effect num : 382
+I1227 12:37:08.779942 17165 laser_mapping.cc:410] get cloud at 1722373611.805, latest imu: 1722373611.9
+I1227 12:37:08.782855 17165 laser_mapping.cc:300] delta norm: 0.00614132, 0.205712
+I1227 12:37:08.782912 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 416 Map grid num: 36299 effect num : 381
+I1227 12:37:08.783218 17165 laser_mapping.cc:410] get cloud at 1722373611.905, latest imu: 1722373612
+I1227 12:37:08.786691 17165 laser_mapping.cc:300] delta norm: 0.00322345, 0.213447
+I1227 12:37:08.786770 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 36315 effect num : 376
+I1227 12:37:08.786774 17165 laser_mapping.cc:372] LIO: create kf 171, state: -21.0394   4.2179 0.500516, kf opt pose: -21.1119  4.22659 0.337904, lio pose: -21.0394   4.2179 0.500516, time: 1722373612
+I1227 12:37:08.786796 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.786798 17165 loop_closing.cc:230] lc: get kf 171 candi: 0
+I1227 12:37:08.790587 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.790608 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+W1227 12:37:08.790997 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.793967 17165 laser_mapping.cc:300] delta norm: 0.00784719, 0.238378
+I1227 12:37:08.794027 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 36324 effect num : 378
+I1227 12:37:08.794351 17165 laser_mapping.cc:410] get cloud at 1722373612.105, latest imu: 1722373612.2
+I1227 12:37:08.797262 17165 laser_mapping.cc:300] delta norm: 0.00861999, 0.212928
+I1227 12:37:08.797330 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 36338 effect num : 377
+I1227 12:37:08.797641 17165 laser_mapping.cc:410] get cloud at 1722373612.205, latest imu: 1722373612.3
+I1227 12:37:08.799978 17165 laser_mapping.cc:300] delta norm: 0.00494567, 0.175736
+I1227 12:37:08.800038 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 36346 effect num : 388
+I1227 12:37:08.800367 17165 laser_mapping.cc:410] get cloud at 1722373612.305, latest imu: 1722373612.4
+I1227 12:37:08.802627 17165 laser_mapping.cc:300] delta norm: 0.00779305, 0.127956
+I1227 12:37:08.802681 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 36354 effect num : 389
+I1227 12:37:08.803002 17165 laser_mapping.cc:410] get cloud at 1722373612.405, latest imu: 1722373612.5
+I1227 12:37:08.805827 17165 laser_mapping.cc:300] delta norm: 0.00661354, 0.218208
+I1227 12:37:08.805884 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 417 Map grid num: 36362 effect num : 375
+I1227 12:37:08.805887 17165 laser_mapping.cc:372] LIO: create kf 172, state: -21.0379  2.13451 0.488018, kf opt pose: -21.1129   2.1432 0.326751, lio pose: -21.0379  2.13451 0.488018, time: 1722373612.5
+I1227 12:37:08.805912 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.805914 17165 loop_closing.cc:230] lc: get kf 172 candi: 0
+I1227 12:37:08.809690 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.809710 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.810032 17165 laser_mapping.cc:410] get cloud at 1722373612.505, latest imu: 1722373612.6
+I1227 12:37:08.813815 17165 laser_mapping.cc:300] delta norm: 0.00504207, 0.164358
+I1227 12:37:08.813879 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 36371 effect num : 378
+I1227 12:37:08.814184 17165 laser_mapping.cc:410] get cloud at 1722373612.605, latest imu: 1722373612.7
+I1227 12:37:08.817618 17165 laser_mapping.cc:300] delta norm: 0.00214133, 0.204958
+I1227 12:37:08.817678 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36382 effect num : 368
+I1227 12:37:08.818005 17165 laser_mapping.cc:410] get cloud at 1722373612.705, latest imu: 1722373612.8
+I1227 12:37:08.820242 17165 laser_mapping.cc:300] delta norm: 0.00205756, 0.157662
+I1227 12:37:08.820307 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36394 effect num : 376
+I1227 12:37:08.820611 17165 laser_mapping.cc:410] get cloud at 1722373612.805, latest imu: 1722373612.9
+I1227 12:37:08.824067 17165 laser_mapping.cc:300] delta norm: 0.00513368, 0.524525
+I1227 12:37:08.824146 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 36411 effect num : 375
+I1227 12:37:08.824453 17165 laser_mapping.cc:410] get cloud at 1722373612.905, latest imu: 1722373613
+I1227 12:37:08.827926 17165 laser_mapping.cc:300] delta norm: 0.00594538, 1.04123
+I1227 12:37:08.828014 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36432 effect num : 367
+I1227 12:37:08.828018 17165 laser_mapping.cc:372] LIO: create kf 173, state: -20.9266 0.192329  0.46309, kf opt pose: -21.0038 0.200868 0.303794, lio pose: -20.9266 0.192329  0.46309, time: 1722373613
+I1227 12:37:08.828042 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.828042 17165 loop_closing.cc:230] lc: get kf 173 candi: 0
+I1227 12:37:08.831874 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.831897 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+W1227 12:37:08.832274 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.835860 17165 laser_mapping.cc:300] delta norm: 0.0066026, 1.21438
+I1227 12:37:08.835939 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36460 effect num : 372
+I1227 12:37:08.835943 17165 laser_mapping.cc:372] LIO: create kf 174, state:  -20.7405 0.0429672  0.455501, kf opt pose:  -20.8179 0.0512737  0.297511, lio pose:  -20.7405 0.0429672  0.455501, time: 1722373613.1
+I1227 12:37:08.835966 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.835968 17165 loop_closing.cc:230] lc: get kf 174 candi: 0
+I1227 12:37:08.839732 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.839753 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.840097 17165 laser_mapping.cc:410] get cloud at 1722373613.105, latest imu: 1722373613.2
+I1227 12:37:08.843700 17165 laser_mapping.cc:300] delta norm: 0.00964836, 1.12866
+I1227 12:37:08.843796 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36479 effect num : 378
+I1227 12:37:08.843801 17165 laser_mapping.cc:372] LIO: create kf 175, state:  -20.4738 0.0247623  0.452682, kf opt pose:  -20.5512 0.0327399  0.296439, lio pose:  -20.4738 0.0247623  0.452682, time: 1722373613.2
+I1227 12:37:08.843822 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.843823 17165 loop_closing.cc:230] lc: get kf 175 candi: 0
+I1227 12:37:08.847533 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.847555 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.847918 17165 laser_mapping.cc:410] get cloud at 1722373613.205, latest imu: 1722373613.3
+I1227 12:37:08.851521 17165 laser_mapping.cc:300] delta norm: 0.00850017, 0.880155
+I1227 12:37:08.851604 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 36502 effect num : 382
+I1227 12:37:08.851955 17165 laser_mapping.cc:410] get cloud at 1722373613.305, latest imu: 1722373613.4
+I1227 12:37:08.855440 17165 laser_mapping.cc:300] delta norm: 0.00883462, 0.266124
+I1227 12:37:08.855499 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 415 Map grid num: 36508 effect num : 378
+I1227 12:37:08.855862 17165 laser_mapping.cc:410] get cloud at 1722373613.405, latest imu: 1722373613.5
+I1227 12:37:08.859344 17165 laser_mapping.cc:300] delta norm: 0.0129158, 0.21602
+I1227 12:37:08.859401 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 36519 effect num : 384
+I1227 12:37:08.859731 17165 laser_mapping.cc:410] get cloud at 1722373613.505, latest imu: 1722373613.6
+I1227 12:37:08.862591 17165 laser_mapping.cc:300] delta norm: 0.00763956, 0.172724
+I1227 12:37:08.862653 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 36526 effect num : 381
+I1227 12:37:08.862977 17165 laser_mapping.cc:410] get cloud at 1722373613.605, latest imu: 1722373613.7
+I1227 12:37:08.866482 17165 laser_mapping.cc:300] delta norm: 0.0020946, 0.139243
+I1227 12:37:08.866542 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36532 effect num : 376
+I1227 12:37:08.866868 17165 laser_mapping.cc:410] get cloud at 1722373613.705, latest imu: 1722373613.8
+I1227 12:37:08.869755 17165 laser_mapping.cc:300] delta norm: 0.0145179, 0.19712
+I1227 12:37:08.869817 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 414 Map grid num: 36546 effect num : 375
+I1227 12:37:08.870127 17165 laser_mapping.cc:410] get cloud at 1722373613.805, latest imu: 1722373613.9
+I1227 12:37:08.873595 17165 laser_mapping.cc:300] delta norm: 0.0142759, 0.204183
+I1227 12:37:08.873659 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36556 effect num : 372
+I1227 12:37:08.873986 17165 laser_mapping.cc:410] get cloud at 1722373613.905, latest imu: 1722373614
+I1227 12:37:08.877560 17165 laser_mapping.cc:300] delta norm: 0.00309163, 0.239597
+I1227 12:37:08.877615 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 36561 effect num : 371
+I1227 12:37:08.877619 17165 laser_mapping.cc:372] LIO: create kf 176, state:  -18.2529 0.0309141   0.45186, kf opt pose: -18.3303 0.036167 0.310066, lio pose:  -18.2529 0.0309141   0.45186, time: 1722373614
+I1227 12:37:08.877642 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.877645 17165 loop_closing.cc:230] lc: get kf 176 candi: 0
+I1227 12:37:08.881570 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.881594 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+W1227 12:37:08.881989 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.885025 17165 laser_mapping.cc:300] delta norm: 0.00787451, 0.212142
+I1227 12:37:08.885089 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 414 Map grid num: 36569 effect num : 389
+I1227 12:37:08.885417 17165 laser_mapping.cc:410] get cloud at 1722373614.105, latest imu: 1722373614.2
+I1227 12:37:08.888486 17165 laser_mapping.cc:300] delta norm: 0.00656158, 0.206261
+I1227 12:37:08.888548 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 36576 effect num : 380
+I1227 12:37:08.888900 17165 laser_mapping.cc:410] get cloud at 1722373614.205, latest imu: 1722373614.3
+I1227 12:37:08.891948 17165 laser_mapping.cc:300] delta norm: 0.0106323, 0.221763
+I1227 12:37:08.892011 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 36584 effect num : 378
+I1227 12:37:08.892338 17165 laser_mapping.cc:410] get cloud at 1722373614.305, latest imu: 1722373614.4
+I1227 12:37:08.895280 17165 laser_mapping.cc:300] delta norm: 0.00650587, 0.204216
+I1227 12:37:08.895339 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36590 effect num : 382
+I1227 12:37:08.895653 17165 laser_mapping.cc:410] get cloud at 1722373614.405, latest imu: 1722373614.5
+I1227 12:37:08.899155 17165 laser_mapping.cc:300] delta norm: 0.00842857, 0.228502
+I1227 12:37:08.899219 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36601 effect num : 372
+I1227 12:37:08.899533 17165 laser_mapping.cc:410] get cloud at 1722373614.505, latest imu: 1722373614.6
+I1227 12:37:08.903110 17165 laser_mapping.cc:300] delta norm: 0.00917136, 0.20123
+I1227 12:37:08.903172 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36611 effect num : 374
+I1227 12:37:08.903479 17165 laser_mapping.cc:410] get cloud at 1722373614.605, latest imu: 1722373614.7
+I1227 12:37:08.906418 17165 laser_mapping.cc:300] delta norm: 0.00605025, 0.216356
+I1227 12:37:08.906478 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36619 effect num : 375
+I1227 12:37:08.906806 17165 laser_mapping.cc:410] get cloud at 1722373614.705, latest imu: 1722373614.8
+I1227 12:37:08.909111 17165 laser_mapping.cc:300] delta norm: 0.00923561, 0.183499
+I1227 12:37:08.909170 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 36624 effect num : 385
+I1227 12:37:08.909174 17165 laser_mapping.cc:372] LIO: create kf 177, state: -16.0052 0.025378  0.44138, kf opt pose:  -16.0826 0.0278669  0.314217, lio pose: -16.0052 0.025378  0.44138, time: 1722373614.8
+I1227 12:37:08.909194 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.909195 17165 loop_closing.cc:230] lc: get kf 177 candi: 0
+I1227 12:37:08.913178 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.913201 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.913549 17165 laser_mapping.cc:410] get cloud at 1722373614.805, latest imu: 1722373614.9
+I1227 12:37:08.917300 17165 laser_mapping.cc:300] delta norm: 0.00642578, 0.29683
+I1227 12:37:08.917369 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 36643 effect num : 377
+I1227 12:37:08.917713 17165 laser_mapping.cc:410] get cloud at 1722373614.905, latest imu: 1722373615
+I1227 12:37:08.920745 17165 laser_mapping.cc:300] delta norm: 0.00904906, 0.0668156
+I1227 12:37:08.920807 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36650 effect num : 379
+W1227 12:37:08.921164 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.924041 17165 laser_mapping.cc:300] delta norm: 0.0095001, 0.147094
+I1227 12:37:08.924099 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 417 Map grid num: 36653 effect num : 374
+I1227 12:37:08.924412 17165 laser_mapping.cc:410] get cloud at 1722373615.105, latest imu: 1722373615.2
+I1227 12:37:08.927907 17165 laser_mapping.cc:300] delta norm: 0.0026123, 0.208597
+I1227 12:37:08.927964 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36659 effect num : 375
+I1227 12:37:08.928274 17165 laser_mapping.cc:410] get cloud at 1722373615.205, latest imu: 1722373615.3
+I1227 12:37:08.931810 17165 laser_mapping.cc:300] delta norm: 0.00690529, 0.148158
+I1227 12:37:08.931867 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36664 effect num : 384
+I1227 12:37:08.932207 17165 laser_mapping.cc:410] get cloud at 1722373615.305, latest imu: 1722373615.4
+I1227 12:37:08.935672 17165 laser_mapping.cc:300] delta norm: 0.00951472, 0.209927
+I1227 12:37:08.935745 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 416 Map grid num: 36672 effect num : 384
+I1227 12:37:08.936060 17165 laser_mapping.cc:410] get cloud at 1722373615.405, latest imu: 1722373615.5
+I1227 12:37:08.939006 17165 laser_mapping.cc:300] delta norm: 0.0031142, 0.176857
+I1227 12:37:08.939066 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 36676 effect num : 385
+I1227 12:37:08.939373 17165 laser_mapping.cc:410] get cloud at 1722373615.505, latest imu: 1722373615.6
+I1227 12:37:08.942906 17165 laser_mapping.cc:300] delta norm: 0.00739425, 0.230648
+I1227 12:37:08.942967 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 36686 effect num : 382
+I1227 12:37:08.942970 17165 laser_mapping.cc:372] LIO: create kf 178, state:  -13.7719 0.0270995   0.43795, kf opt pose:  -13.8493 0.0268467  0.325319, lio pose:  -13.7719 0.0270995   0.43795, time: 1722373615.6
+I1227 12:37:08.942991 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.942993 17165 loop_closing.cc:230] lc: get kf 178 candi: 0
+I1227 12:37:08.946969 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.946991 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.947336 17165 laser_mapping.cc:410] get cloud at 1722373615.605, latest imu: 1722373615.7
+I1227 12:37:08.951148 17165 laser_mapping.cc:300] delta norm: 0.00663365, 0.149902
+I1227 12:37:08.951224 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 36696 effect num : 388
+I1227 12:37:08.951557 17165 laser_mapping.cc:410] get cloud at 1722373615.705, latest imu: 1722373615.8
+I1227 12:37:08.953939 17165 laser_mapping.cc:300] delta norm: 0.00786874, 0.195336
+I1227 12:37:08.953998 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 36705 effect num : 377
+I1227 12:37:08.954308 17165 laser_mapping.cc:410] get cloud at 1722373615.805, latest imu: 1722373615.9
+I1227 12:37:08.956645 17165 laser_mapping.cc:300] delta norm: 0.00398755, 0.137355
+I1227 12:37:08.956702 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 36711 effect num : 374
+I1227 12:37:08.957031 17165 laser_mapping.cc:410] get cloud at 1722373615.905, latest imu: 1722373616
+I1227 12:37:08.959985 17165 laser_mapping.cc:300] delta norm: 0.00645679, 0.170985
+I1227 12:37:08.960052 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36720 effect num : 384
+W1227 12:37:08.960402 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:08.963976 17165 laser_mapping.cc:300] delta norm: 0.00843658, 0.182231
+I1227 12:37:08.964039 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 416 Map grid num: 36723 effect num : 382
+I1227 12:37:08.964361 17165 laser_mapping.cc:410] get cloud at 1722373616.105, latest imu: 1722373616.2
+I1227 12:37:08.967361 17165 laser_mapping.cc:300] delta norm: 0.00621612, 0.169573
+I1227 12:37:08.967427 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 36731 effect num : 380
+I1227 12:37:08.967768 17165 laser_mapping.cc:410] get cloud at 1722373616.205, latest imu: 1722373616.3
+I1227 12:37:08.971458 17165 laser_mapping.cc:300] delta norm: 0.00744665, 0.211368
+I1227 12:37:08.971529 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 36739 effect num : 386
+I1227 12:37:08.971884 17165 laser_mapping.cc:410] get cloud at 1722373616.305, latest imu: 1722373616.4
+I1227 12:37:08.974921 17165 laser_mapping.cc:300] delta norm: 0.00579888, 0.184674
+I1227 12:37:08.974987 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 36745 effect num : 373
+I1227 12:37:08.974990 17165 laser_mapping.cc:372] LIO: create kf 179, state: -11.5194 0.024258 0.419486, kf opt pose:  -11.5968 0.0212303  0.321515, lio pose: -11.5194 0.024258 0.419486, time: 1722373616.4
+I1227 12:37:08.975041 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:08.975044 17165 loop_closing.cc:230] lc: get kf 179 candi: 0
+I1227 12:37:08.979022 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:08.979049 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:08.979414 17165 laser_mapping.cc:410] get cloud at 1722373616.405, latest imu: 1722373616.5
+I1227 12:37:08.983368 17165 laser_mapping.cc:300] delta norm: 0.00255485, 0.182823
+I1227 12:37:08.983436 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36754 effect num : 382
+I1227 12:37:08.983807 17165 laser_mapping.cc:410] get cloud at 1722373616.505, latest imu: 1722373616.6
+I1227 12:37:08.987561 17165 laser_mapping.cc:300] delta norm: 0.00168128, 0.144558
+I1227 12:37:08.987630 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 36765 effect num : 373
+I1227 12:37:08.987995 17165 laser_mapping.cc:410] get cloud at 1722373616.605, latest imu: 1722373616.7
+I1227 12:37:08.991652 17165 laser_mapping.cc:300] delta norm: 0.0110304, 0.191016
+I1227 12:37:08.991737 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36771 effect num : 388
+I1227 12:37:08.992074 17165 laser_mapping.cc:410] get cloud at 1722373616.705, latest imu: 1722373616.8
+I1227 12:37:08.995071 17165 laser_mapping.cc:300] delta norm: 0.00264015, 0.240072
+I1227 12:37:08.995141 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 36781 effect num : 377
+I1227 12:37:08.995468 17165 laser_mapping.cc:410] get cloud at 1722373616.805, latest imu: 1722373616.9
+I1227 12:37:08.999130 17165 laser_mapping.cc:300] delta norm: 0.00672812, 0.091884
+I1227 12:37:08.999198 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36790 effect num : 384
+I1227 12:37:08.999536 17165 laser_mapping.cc:410] get cloud at 1722373616.905, latest imu: 1722373617
+I1227 12:37:09.003183 17165 laser_mapping.cc:300] delta norm: 0.00428463, 0.167707
+I1227 12:37:09.003247 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36801 effect num : 384
+W1227 12:37:09.003612 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:09.007154 17165 laser_mapping.cc:300] delta norm: 0.00618915, 0.266469
+I1227 12:37:09.007217 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36808 effect num : 377
+I1227 12:37:09.007541 17165 laser_mapping.cc:410] get cloud at 1722373617.105, latest imu: 1722373617.2
+I1227 12:37:09.010460 17165 laser_mapping.cc:300] delta norm: 0.00781717, 0.233552
+I1227 12:37:09.010519 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 416 Map grid num: 36818 effect num : 374
+I1227 12:37:09.010524 17165 laser_mapping.cc:372] LIO: create kf 180, state: -9.29352 0.019039  0.40315, kf opt pose:  -9.37081 0.0132702  0.319668, lio pose: -9.29352 0.019039  0.40315, time: 1722373617.2
+I1227 12:37:09.010545 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:09.010546 17165 loop_closing.cc:230] lc: get kf 180 candi: 0
+I1227 12:37:09.014652 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:09.014680 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+I1227 12:37:09.015053 17165 laser_mapping.cc:410] get cloud at 1722373617.205, latest imu: 1722373617.3
+I1227 12:37:09.018987 17165 laser_mapping.cc:300] delta norm: 0.00455673, 0.228233
+I1227 12:37:09.019060 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 427 Map grid num: 36829 effect num : 387
+I1227 12:37:09.019400 17165 laser_mapping.cc:410] get cloud at 1722373617.305, latest imu: 1722373617.4
+I1227 12:37:09.021955 17165 laser_mapping.cc:300] delta norm: 0.00747604, 0.118774
+I1227 12:37:09.022019 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36838 effect num : 387
+I1227 12:37:09.022354 17165 laser_mapping.cc:410] get cloud at 1722373617.405, latest imu: 1722373617.5
+I1227 12:37:09.025398 17165 laser_mapping.cc:300] delta norm: 0.00520219, 0.270615
+I1227 12:37:09.025461 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 36851 effect num : 394
+I1227 12:37:09.025804 17165 laser_mapping.cc:410] get cloud at 1722373617.505, latest imu: 1722373617.6
+I1227 12:37:09.028827 17165 laser_mapping.cc:300] delta norm: 0.00604588, 0.208127
+I1227 12:37:09.028892 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 417 Map grid num: 36858 effect num : 385
+I1227 12:37:09.029219 17165 laser_mapping.cc:410] get cloud at 1722373617.605, latest imu: 1722373617.7
+I1227 12:37:09.032208 17165 laser_mapping.cc:300] delta norm: 0.0010733, 0.207592
+I1227 12:37:09.032262 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 36862 effect num : 383
+I1227 12:37:09.032580 17165 laser_mapping.cc:410] get cloud at 1722373617.705, latest imu: 1722373617.8
+I1227 12:37:09.036144 17165 laser_mapping.cc:300] delta norm: 0.00558533, 0.171913
+I1227 12:37:09.036204 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36870 effect num : 380
+I1227 12:37:09.036518 17165 laser_mapping.cc:410] get cloud at 1722373617.805, latest imu: 1722373617.9
+I1227 12:37:09.039503 17165 laser_mapping.cc:300] delta norm: 0.00659429, 0.204392
+I1227 12:37:09.039565 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36878 effect num : 371
+I1227 12:37:09.039893 17165 laser_mapping.cc:410] get cloud at 1722373617.905, latest imu: 1722373618
+I1227 12:37:09.042814 17165 laser_mapping.cc:300] delta norm: 0.00623179, 0.215261
+I1227 12:37:09.042871 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36884 effect num : 380
+I1227 12:37:09.042874 17165 laser_mapping.cc:372] LIO: create kf 181, state:  -7.04664 0.0147174  0.414191, kf opt pose:   -7.12406 0.00619954   0.345332, lio pose:  -7.04664 0.0147174  0.414191, time: 1722373618
+I1227 12:37:09.042894 17165 loop_closing.cc:258] skip because last loop kf: 161
+I1227 12:37:09.042896 17165 loop_closing.cc:230] lc: get kf 181 candi: 0
+I1227 12:37:09.047003 17165 loop_closing.cc:692] loop outliers: 0/7
+I1227 12:37:09.047030 17165 loop_closing.cc:705] optimize finished, loops: 7/7
+W1227 12:37:09.047428 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:09.051316 17165 laser_mapping.cc:300] delta norm: 0.0115832, 0.115559
+I1227 12:37:09.051385 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36897 effect num : 384
+I1227 12:37:09.051743 17165 laser_mapping.cc:410] get cloud at 1722373618.105, latest imu: 1722373618.2
+I1227 12:37:09.054759 17165 laser_mapping.cc:300] delta norm: 0.00478607, 0.172954
+I1227 12:37:09.054821 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36906 effect num : 393
+I1227 12:37:09.055137 17165 laser_mapping.cc:410] get cloud at 1722373618.205, latest imu: 1722373618.3
+I1227 12:37:09.058796 17165 laser_mapping.cc:300] delta norm: 0.0045931, 0.223646
+I1227 12:37:09.058859 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 36914 effect num : 390
+I1227 12:37:09.059188 17165 laser_mapping.cc:410] get cloud at 1722373618.305, latest imu: 1722373618.4
+I1227 12:37:09.061667 17165 laser_mapping.cc:300] delta norm: 0.00961658, 0.192827
+I1227 12:37:09.061749 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 36920 effect num : 391
+I1227 12:37:09.062076 17165 laser_mapping.cc:410] get cloud at 1722373618.405, latest imu: 1722373618.5
+I1227 12:37:09.065183 17165 laser_mapping.cc:300] delta norm: 0.00703012, 0.226101
+I1227 12:37:09.065253 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 36936 effect num : 387
+I1227 12:37:09.065584 17165 laser_mapping.cc:410] get cloud at 1722373618.505, latest imu: 1722373618.6
+I1227 12:37:09.069345 17165 laser_mapping.cc:300] delta norm: 0.00588414, 0.184784
+I1227 12:37:09.069433 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 36938 effect num : 396
+I1227 12:37:09.069780 17165 laser_mapping.cc:410] get cloud at 1722373618.605, latest imu: 1722373618.7
+I1227 12:37:09.073467 17165 laser_mapping.cc:300] delta norm: 0.00615925, 0.19365
+I1227 12:37:09.073534 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36945 effect num : 382
+I1227 12:37:09.073882 17165 laser_mapping.cc:410] get cloud at 1722373618.705, latest imu: 1722373618.8
+I1227 12:37:09.077607 17165 laser_mapping.cc:300] delta norm: 0.00823892, 0.278314
+I1227 12:37:09.077680 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 36954 effect num : 386
+I1227 12:37:09.077684 17165 laser_mapping.cc:372] LIO: create kf 182, state:  -4.81043 0.0247133  0.384541, kf opt pose:  -4.88769 0.0134331  0.330228, lio pose:  -4.81043 0.0247133  0.384541, time: 1722373618.8
+I1227 12:37:09.077733 17165 loop_closing.cc:322] lc candi: 1
+I1227 12:37:09.077737 17165 loop_closing.cc:230] lc: get kf 182 candi: 1
+I1227 12:37:09.077739 17165 loop_closing.cc:350] aligning 86 with 182
+I1227 12:37:09.141058 17165 loop_closing.cc:336] candi 86, 182 s: 3.87319
+I1227 12:37:09.141080 17165 loop_closing.cc:343] success: 1/1
+I1227 12:37:09.156424 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.156457 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.156843 17165 laser_mapping.cc:410] get cloud at 1722373618.805, latest imu: 1722373618.9
+I1227 12:37:09.159595 17165 laser_mapping.cc:300] delta norm: 0.00633513, 0.131204
+I1227 12:37:09.159663 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 36966 effect num : 372
+I1227 12:37:09.160051 17165 laser_mapping.cc:410] get cloud at 1722373618.905, latest imu: 1722373619
+I1227 12:37:09.163730 17165 laser_mapping.cc:300] delta norm: 0.00386518, 0.180871
+I1227 12:37:09.163800 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 36976 effect num : 382
+W1227 12:37:09.164162 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:09.166493 17165 laser_mapping.cc:300] delta norm: 0.00799934, 0.159784
+I1227 12:37:09.166555 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 430 Map grid num: 36988 effect num : 397
+I1227 12:37:09.166888 17165 laser_mapping.cc:410] get cloud at 1722373619.105, latest imu: 1722373619.2
+I1227 12:37:09.170471 17165 laser_mapping.cc:300] delta norm: 0.00471967, 0.174753
+I1227 12:37:09.170532 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 36997 effect num : 384
+I1227 12:37:09.170871 17165 laser_mapping.cc:410] get cloud at 1722373619.205, latest imu: 1722373619.3
+I1227 12:37:09.174453 17165 laser_mapping.cc:300] delta norm: 0.00738773, 0.223752
+I1227 12:37:09.174508 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 37008 effect num : 381
+I1227 12:37:09.174849 17165 laser_mapping.cc:410] get cloud at 1722373619.305, latest imu: 1722373619.4
+I1227 12:37:09.178455 17165 laser_mapping.cc:300] delta norm: 0.0034018, 0.20563
+I1227 12:37:09.178516 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 37015 effect num : 381
+I1227 12:37:09.178853 17165 laser_mapping.cc:410] get cloud at 1722373619.405, latest imu: 1722373619.5
+I1227 12:37:09.181257 17165 laser_mapping.cc:300] delta norm: 0.00609767, 0.177485
+I1227 12:37:09.181315 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 37026 effect num : 385
+I1227 12:37:09.181628 17165 laser_mapping.cc:410] get cloud at 1722373619.505, latest imu: 1722373619.6
+I1227 12:37:09.185348 17165 laser_mapping.cc:300] delta norm: 0.00720523, 0.162328
+I1227 12:37:09.185424 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 37038 effect num : 379
+I1227 12:37:09.185428 17165 laser_mapping.cc:372] LIO: create kf 183, state:  -2.57251 0.0294278  0.389597, kf opt pose:  -2.63047 0.0281893  0.129974, lio pose:  -2.57251 0.0294278  0.389597, time: 1722373619.6
+I1227 12:37:09.185484 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.185487 17165 loop_closing.cc:230] lc: get kf 183 candi: 0
+I1227 12:37:09.189783 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.189811 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.190167 17165 laser_mapping.cc:410] get cloud at 1722373619.605, latest imu: 1722373619.7
+I1227 12:37:09.194124 17165 laser_mapping.cc:300] delta norm: 0.00993637, 0.20415
+I1227 12:37:09.194191 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 37042 effect num : 382
+I1227 12:37:09.194538 17165 laser_mapping.cc:410] get cloud at 1722373619.705, latest imu: 1722373619.8
+I1227 12:37:09.197592 17165 laser_mapping.cc:300] delta norm: 0.00467082, 0.21737
+I1227 12:37:09.197659 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 37050 effect num : 387
+I1227 12:37:09.198011 17165 laser_mapping.cc:410] get cloud at 1722373619.805, latest imu: 1722373619.9
+I1227 12:37:09.201004 17165 laser_mapping.cc:300] delta norm: 0.00575298, 0.249993
+I1227 12:37:09.201064 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 37059 effect num : 386
+I1227 12:37:09.201391 17165 laser_mapping.cc:410] get cloud at 1722373619.905, latest imu: 1722373620
+I1227 12:37:09.204388 17165 laser_mapping.cc:300] delta norm: 0.00555788, 0.162959
+I1227 12:37:09.204448 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 37065 effect num : 387
+W1227 12:37:09.204823 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:09.208348 17165 laser_mapping.cc:300] delta norm: 0.00429683, 0.153455
+I1227 12:37:09.208407 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 37073 effect num : 388
+I1227 12:37:09.208732 17165 laser_mapping.cc:410] get cloud at 1722373620.105, latest imu: 1722373620.2
+I1227 12:37:09.211684 17165 laser_mapping.cc:300] delta norm: 0.00967982, 0.265771
+I1227 12:37:09.211761 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37081 effect num : 387
+I1227 12:37:09.212077 17165 laser_mapping.cc:410] get cloud at 1722373620.205, latest imu: 1722373620.3
+I1227 12:37:09.215070 17165 laser_mapping.cc:300] delta norm: 0.00563163, 0.177073
+I1227 12:37:09.215133 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 37091 effect num : 385
+I1227 12:37:09.215456 17165 laser_mapping.cc:410] get cloud at 1722373620.305, latest imu: 1722373620.4
+I1227 12:37:09.218546 17165 laser_mapping.cc:300] delta norm: 0.0134885, 0.195575
+I1227 12:37:09.218613 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37098 effect num : 392
+I1227 12:37:09.218617 17165 laser_mapping.cc:372] LIO: create kf 184, state: -0.322575 0.0274493  0.368221, kf opt pose: -0.380579 0.0250061  0.116479, lio pose: -0.322575 0.0274493  0.368221, time: 1722373620.4
+I1227 12:37:09.218640 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.218642 17165 loop_closing.cc:230] lc: get kf 184 candi: 0
+I1227 12:37:09.222850 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.222875 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.223217 17165 laser_mapping.cc:410] get cloud at 1722373620.405, latest imu: 1722373620.5
+I1227 12:37:09.226917 17165 laser_mapping.cc:300] delta norm: 0.00469487, 0.210712
+I1227 12:37:09.226981 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 416 Map grid num: 37107 effect num : 370
+I1227 12:37:09.227314 17165 laser_mapping.cc:410] get cloud at 1722373620.505, latest imu: 1722373620.6
+I1227 12:37:09.229797 17165 laser_mapping.cc:300] delta norm: 0.0120574, 0.14959
+I1227 12:37:09.229866 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 37117 effect num : 396
+I1227 12:37:09.230191 17165 laser_mapping.cc:410] get cloud at 1722373620.605, latest imu: 1722373620.7
+I1227 12:37:09.233842 17165 laser_mapping.cc:300] delta norm: 0.00684982, 0.220304
+I1227 12:37:09.233932 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 37124 effect num : 390
+I1227 12:37:09.234256 17165 laser_mapping.cc:410] get cloud at 1722373620.705, latest imu: 1722373620.8
+I1227 12:37:09.237290 17165 laser_mapping.cc:300] delta norm: 0.0109774, 0.187586
+I1227 12:37:09.237352 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 37133 effect num : 391
+I1227 12:37:09.237676 17165 laser_mapping.cc:410] get cloud at 1722373620.805, latest imu: 1722373620.9
+I1227 12:37:09.240661 17165 laser_mapping.cc:300] delta norm: 0.00959477, 0.259776
+I1227 12:37:09.240739 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 37148 effect num : 379
+I1227 12:37:09.241061 17165 laser_mapping.cc:410] get cloud at 1722373620.905, latest imu: 1722373621
+I1227 12:37:09.244002 17165 laser_mapping.cc:300] delta norm: 0.00538086, 0.0832157
+I1227 12:37:09.244061 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 417 Map grid num: 37155 effect num : 384
+I1227 12:37:09.244065 17165 laser_mapping.cc:372] LIO: create kf 185, state:   1.69214 0.0149599  0.359938, kf opt pose:   1.63419 0.0114175  0.114232, lio pose:   1.69214 0.0149599  0.359938, time: 1722373621
+I1227 12:37:09.244086 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.244088 17165 loop_closing.cc:230] lc: get kf 185 candi: 0
+I1227 12:37:09.248973 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.249002 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+W1227 12:37:09.249398 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:09.253273 17165 laser_mapping.cc:300] delta norm: 0.00636444, 0.218731
+I1227 12:37:09.253340 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 37162 effect num : 380
+I1227 12:37:09.253705 17165 laser_mapping.cc:410] get cloud at 1722373621.105, latest imu: 1722373621.2
+I1227 12:37:09.256809 17165 laser_mapping.cc:300] delta norm: 0.00984177, 0.162448
+I1227 12:37:09.256873 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37171 effect num : 389
+I1227 12:37:09.257203 17165 laser_mapping.cc:410] get cloud at 1722373621.205, latest imu: 1722373621.3
+I1227 12:37:09.260191 17165 laser_mapping.cc:300] delta norm: 0.00689246, 0.187479
+I1227 12:37:09.260254 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37183 effect num : 378
+I1227 12:37:09.260577 17165 laser_mapping.cc:410] get cloud at 1722373621.305, latest imu: 1722373621.4
+I1227 12:37:09.263583 17165 laser_mapping.cc:300] delta norm: 0.00917571, 0.222613
+I1227 12:37:09.263646 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 37191 effect num : 384
+I1227 12:37:09.263993 17165 laser_mapping.cc:410] get cloud at 1722373621.405, latest imu: 1722373621.5
+I1227 12:37:09.267668 17165 laser_mapping.cc:300] delta norm: 0.00837163, 0.220946
+I1227 12:37:09.267753 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 37199 effect num : 382
+I1227 12:37:09.268080 17165 laser_mapping.cc:410] get cloud at 1722373621.505, latest imu: 1722373621.6
+I1227 12:37:09.271736 17165 laser_mapping.cc:300] delta norm: 0.0105069, 0.201392
+I1227 12:37:09.271797 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 430 Map grid num: 37211 effect num : 388
+I1227 12:37:09.271801 17165 laser_mapping.cc:372] LIO: create kf 186, state:   3.80517 0.0160364  0.343904, kf opt pose:  3.74725 0.011355 0.105022, lio pose:   3.80517 0.0160364  0.343904, time: 1722373621.6
+I1227 12:37:09.271826 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.271827 17165 loop_closing.cc:230] lc: get kf 186 candi: 0
+I1227 12:37:09.276142 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.276168 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.276504 17165 laser_mapping.cc:410] get cloud at 1722373621.605, latest imu: 1722373621.7
+I1227 12:37:09.280258 17165 laser_mapping.cc:300] delta norm: 0.00386137, 0.171503
+I1227 12:37:09.280321 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 37221 effect num : 373
+I1227 12:37:09.280663 17165 laser_mapping.cc:410] get cloud at 1722373621.705, latest imu: 1722373621.8
+I1227 12:37:09.283746 17165 laser_mapping.cc:300] delta norm: 0.0081983, 0.250585
+I1227 12:37:09.283804 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 37227 effect num : 387
+I1227 12:37:09.284129 17165 laser_mapping.cc:410] get cloud at 1722373621.805, latest imu: 1722373621.9
+I1227 12:37:09.287711 17165 laser_mapping.cc:300] delta norm: 0.0143327, 0.170217
+I1227 12:37:09.287802 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 37242 effect num : 373
+I1227 12:37:09.288131 17165 laser_mapping.cc:410] get cloud at 1722373621.905, latest imu: 1722373622
+I1227 12:37:09.291174 17165 laser_mapping.cc:300] delta norm: 0.00267486, 0.22131
+I1227 12:37:09.291239 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 428 Map grid num: 37253 effect num : 394
+W1227 12:37:09.291597 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:09.293932 17165 laser_mapping.cc:300] delta norm: 0.0124092, 0.135577
+I1227 12:37:09.293992 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 37265 effect num : 381
+I1227 12:37:09.294303 17165 laser_mapping.cc:410] get cloud at 1722373622.105, latest imu: 1722373622.2
+I1227 12:37:09.297278 17165 laser_mapping.cc:300] delta norm: 0.00566613, 0.27665
+I1227 12:37:09.297340 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 417 Map grid num: 37271 effect num : 382
+I1227 12:37:09.297344 17165 laser_mapping.cc:372] LIO: create kf 187, state:    5.8987 0.0175876  0.331167, kf opt pose:   5.84082 0.0117684 0.0989474, lio pose:    5.8987 0.0175876  0.331167, time: 1722373622.2
+I1227 12:37:09.297369 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.297370 17165 loop_closing.cc:230] lc: get kf 187 candi: 0
+I1227 12:37:09.301697 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.301733 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.302090 17165 laser_mapping.cc:410] get cloud at 1722373622.205, latest imu: 1722373622.3
+I1227 12:37:09.305977 17165 laser_mapping.cc:300] delta norm: 0.00855474, 0.115948
+I1227 12:37:09.306046 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 37281 effect num : 379
+I1227 12:37:09.306393 17165 laser_mapping.cc:410] get cloud at 1722373622.305, latest imu: 1722373622.4
+I1227 12:37:09.309548 17165 laser_mapping.cc:300] delta norm: 0.0058407, 0.150525
+I1227 12:37:09.309612 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 37289 effect num : 379
+I1227 12:37:09.309976 17165 laser_mapping.cc:410] get cloud at 1722373622.405, latest imu: 1722373622.5
+I1227 12:37:09.313946 17165 laser_mapping.cc:300] delta norm: 0.00295682, 0.234163
+I1227 12:37:09.314010 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 37300 effect num : 375
+I1227 12:37:09.314353 17165 laser_mapping.cc:410] get cloud at 1722373622.505, latest imu: 1722373622.6
+I1227 12:37:09.318233 17165 laser_mapping.cc:300] delta norm: 0.00213709, 0.181957
+I1227 12:37:09.318297 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 37307 effect num : 377
+I1227 12:37:09.318637 17165 laser_mapping.cc:410] get cloud at 1722373622.605, latest imu: 1722373622.7
+I1227 12:37:09.322306 17165 laser_mapping.cc:300] delta norm: 0.00747463, 0.171967
+I1227 12:37:09.322369 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 430 Map grid num: 37316 effect num : 388
+I1227 12:37:09.322695 17165 laser_mapping.cc:410] get cloud at 1722373622.705, latest imu: 1722373622.8
+I1227 12:37:09.325662 17165 laser_mapping.cc:300] delta norm: 0.00737955, 0.228006
+I1227 12:37:09.325735 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37327 effect num : 393
+I1227 12:37:09.325767 17165 laser_mapping.cc:372] LIO: create kf 188, state:   8.00249 0.0215883  0.330919, kf opt pose:   7.9446 0.014553 0.105438, lio pose:   8.00249 0.0215883  0.330919, time: 1722373622.8
+I1227 12:37:09.325793 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.325793 17165 loop_closing.cc:230] lc: get kf 188 candi: 0
+I1227 12:37:09.330078 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.330103 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.330448 17165 laser_mapping.cc:410] get cloud at 1722373622.805, latest imu: 1722373622.9
+I1227 12:37:09.334239 17165 laser_mapping.cc:300] delta norm: 0.00567144, 0.177631
+I1227 12:37:09.334301 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 37338 effect num : 382
+I1227 12:37:09.334630 17165 laser_mapping.cc:410] get cloud at 1722373622.905, latest imu: 1722373623
+I1227 12:37:09.338267 17165 laser_mapping.cc:300] delta norm: 0.00540434, 0.185811
+I1227 12:37:09.338325 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 37345 effect num : 374
+W1227 12:37:09.338681 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:09.342202 17165 laser_mapping.cc:300] delta norm: 0.00548418, 0.191587
+I1227 12:37:09.342265 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 417 Map grid num: 37358 effect num : 385
+I1227 12:37:09.342577 17165 laser_mapping.cc:410] get cloud at 1722373623.105, latest imu: 1722373623.2
+I1227 12:37:09.346192 17165 laser_mapping.cc:300] delta norm: 0.00374782, 0.256825
+I1227 12:37:09.346257 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 37368 effect num : 375
+I1227 12:37:09.346581 17165 laser_mapping.cc:410] get cloud at 1722373623.205, latest imu: 1722373623.3
+I1227 12:37:09.349620 17165 laser_mapping.cc:300] delta norm: 0.00480349, 0.172838
+I1227 12:37:09.349680 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 37373 effect num : 381
+I1227 12:37:09.350024 17165 laser_mapping.cc:410] get cloud at 1722373623.305, latest imu: 1722373623.4
+I1227 12:37:09.353729 17165 laser_mapping.cc:300] delta norm: 0.00791381, 0.250509
+I1227 12:37:09.353797 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 37383 effect num : 382
+I1227 12:37:09.353802 17165 laser_mapping.cc:372] LIO: create kf 189, state:   10.1057 0.0107837  0.326197, kf opt pose:    10.0478 0.00255862   0.107369, lio pose:   10.1057 0.0107837  0.326197, time: 1722373623.4
+I1227 12:37:09.353826 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.353828 17165 loop_closing.cc:230] lc: get kf 189 candi: 0
+I1227 12:37:09.358201 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.358229 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.358582 17165 laser_mapping.cc:410] get cloud at 1722373623.405, latest imu: 1722373623.5
+I1227 12:37:09.362459 17165 laser_mapping.cc:300] delta norm: 0.0080451, 0.207497
+I1227 12:37:09.362524 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 37393 effect num : 376
+I1227 12:37:09.362892 17165 laser_mapping.cc:410] get cloud at 1722373623.505, latest imu: 1722373623.6
+I1227 12:37:09.366554 17165 laser_mapping.cc:300] delta norm: 0.0021769, 0.241602
+I1227 12:37:09.366617 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 37402 effect num : 374
+I1227 12:37:09.366977 17165 laser_mapping.cc:410] get cloud at 1722373623.605, latest imu: 1722373623.7
+I1227 12:37:09.369448 17165 laser_mapping.cc:300] delta norm: 0.0034861, 0.173597
+I1227 12:37:09.369513 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37413 effect num : 379
+I1227 12:37:09.369858 17165 laser_mapping.cc:410] get cloud at 1722373623.705, latest imu: 1722373623.8
+I1227 12:37:09.372869 17165 laser_mapping.cc:300] delta norm: 0.0083953, 0.0737794
+I1227 12:37:09.372931 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 37420 effect num : 386
+I1227 12:37:09.373291 17165 laser_mapping.cc:410] get cloud at 1722373623.805, latest imu: 1722373623.9
+I1227 12:37:09.377020 17165 laser_mapping.cc:300] delta norm: 0.00967021, 0.207538
+I1227 12:37:09.377082 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 37431 effect num : 388
+I1227 12:37:09.377403 17165 laser_mapping.cc:410] get cloud at 1722373623.905, latest imu: 1722373624
+I1227 12:37:09.381032 17165 laser_mapping.cc:300] delta norm: 0.0063194, 0.199365
+I1227 12:37:09.381099 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 37438 effect num : 378
+I1227 12:37:09.381103 17165 laser_mapping.cc:372] LIO: create kf 190, state:    12.204 0.0189778   0.30657, kf opt pose:    12.1461 0.00964563   0.094483, lio pose:    12.204 0.0189778   0.30657, time: 1722373624
+I1227 12:37:09.381129 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.381131 17165 loop_closing.cc:230] lc: get kf 190 candi: 0
+I1227 12:37:09.385546 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.385571 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+W1227 12:37:09.385990 17165 laser_mapping.cc:397] Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+I1227 12:37:09.389825 17165 laser_mapping.cc:300] delta norm: 0.00112052, 0.270166
+I1227 12:37:09.389885 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 37449 effect num : 384
+I1227 12:37:09.390218 17165 laser_mapping.cc:410] get cloud at 1722373624.105, latest imu: 1722373624.2
+I1227 12:37:09.393221 17165 laser_mapping.cc:300] delta norm: 0.00350815, 0.200895
+I1227 12:37:09.393278 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 421 Map grid num: 37458 effect num : 382
+I1227 12:37:09.393603 17165 laser_mapping.cc:410] get cloud at 1722373624.205, latest imu: 1722373624.3
+I1227 12:37:09.396670 17165 laser_mapping.cc:300] delta norm: 0.00441013, 0.196647
+I1227 12:37:09.396746 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 37465 effect num : 378
+I1227 12:37:09.397081 17165 laser_mapping.cc:410] get cloud at 1722373624.305, latest imu: 1722373624.4
+I1227 12:37:09.400168 17165 laser_mapping.cc:300] delta norm: 0.000696867, 0.200454
+I1227 12:37:09.400231 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 422 Map grid num: 37469 effect num : 380
+I1227 12:37:09.400553 17165 laser_mapping.cc:410] get cloud at 1722373624.405, latest imu: 1722373624.5
+I1227 12:37:09.404165 17165 laser_mapping.cc:300] delta norm: 0.0045155, 0.21767
+I1227 12:37:09.404230 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 37481 effect num : 372
+I1227 12:37:09.404552 17165 laser_mapping.cc:410] get cloud at 1722373624.505, latest imu: 1722373624.6
+I1227 12:37:09.407508 17165 laser_mapping.cc:300] delta norm: 0.0147383, 0.132907
+I1227 12:37:09.407564 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 37488 effect num : 382
+I1227 12:37:09.407568 17165 laser_mapping.cc:372] LIO: create kf 191, state:   14.3065 0.0269569  0.293803, kf opt pose:   14.2487 0.0164781 0.0884707, lio pose:   14.3065 0.0269569  0.293803, time: 1722373624.6
+I1227 12:37:09.407593 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.407593 17165 loop_closing.cc:230] lc: get kf 191 candi: 0
+I1227 12:37:09.411926 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.411953 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.412290 17165 laser_mapping.cc:410] get cloud at 1722373624.605, latest imu: 1722373624.7
+I1227 12:37:09.415467 17165 laser_mapping.cc:300] delta norm: 0.0109637, 0.168799
+I1227 12:37:09.415532 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 37495 effect num : 394
+I1227 12:37:09.415889 17165 laser_mapping.cc:410] get cloud at 1722373624.705, latest imu: 1722373624.8
+I1227 12:37:09.419631 17165 laser_mapping.cc:300] delta norm: 0.00615031, 0.162483
+I1227 12:37:09.419735 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37503 effect num : 385
+I1227 12:37:09.420073 17165 laser_mapping.cc:410] get cloud at 1722373624.805, latest imu: 1722373624.9
+I1227 12:37:09.423785 17165 laser_mapping.cc:300] delta norm: 0.0046232, 0.205175
+I1227 12:37:09.423842 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 37513 effect num : 364
+I1227 12:37:09.424166 17165 laser_mapping.cc:410] get cloud at 1722373624.905, latest imu: 1722373625
+I1227 12:37:09.427749 17165 laser_mapping.cc:300] delta norm: 0.00484294, 0.244473
+I1227 12:37:09.427814 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 418 Map grid num: 37523 effect num : 380
+I1227 12:37:09.428136 17165 laser_mapping.cc:410] get cloud at 1722373625.005, latest imu: 1722373625.1
+I1227 12:37:09.431771 17165 laser_mapping.cc:300] delta norm: 0.0100232, 0.195681
+I1227 12:37:09.431836 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 37536 effect num : 388
+I1227 12:37:09.432156 17165 laser_mapping.cc:410] get cloud at 1722373625.105, latest imu: 1722373625.2
+I1227 12:37:09.435153 17165 laser_mapping.cc:300] delta norm: 0.0127002, 0.203966
+I1227 12:37:09.435210 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 37542 effect num : 385
+I1227 12:37:09.435214 17165 laser_mapping.cc:372] LIO: create kf 192, state:  16.3976 0.005732 0.298429, kf opt pose:     16.3397 -0.00598074   0.0996565, lio pose:  16.3976 0.005732 0.298429, time: 1722373625.2
+I1227 12:37:09.435237 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.435238 17165 loop_closing.cc:230] lc: get kf 192 candi: 0
+I1227 12:37:09.439574 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.439602 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.439963 17165 laser_mapping.cc:410] get cloud at 1722373625.205, latest imu: 1722373625.3
+I1227 12:37:09.442516 17165 laser_mapping.cc:300] delta norm: 0.0087969, 0.1316
+I1227 12:37:09.442581 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 37550 effect num : 387
+I1227 12:37:09.442929 17165 laser_mapping.cc:410] get cloud at 1722373625.305, latest imu: 1722373625.4
+I1227 12:37:09.445978 17165 laser_mapping.cc:300] delta norm: 0.0100624, 0.175406
+I1227 12:37:09.446043 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37560 effect num : 382
+I1227 12:37:09.446372 17165 laser_mapping.cc:410] get cloud at 1722373625.405, latest imu: 1722373625.5
+I1227 12:37:09.450052 17165 laser_mapping.cc:300] delta norm: 0.00319275, 0.138453
+I1227 12:37:09.450114 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37564 effect num : 381
+I1227 12:37:09.450445 17165 laser_mapping.cc:410] get cloud at 1722373625.505, latest imu: 1722373625.6
+I1227 12:37:09.453512 17165 laser_mapping.cc:300] delta norm: 0.0053924, 0.13993
+I1227 12:37:09.453570 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 424 Map grid num: 37573 effect num : 390
+I1227 12:37:09.453904 17165 laser_mapping.cc:410] get cloud at 1722373625.605, latest imu: 1722373625.7
+I1227 12:37:09.457542 17165 laser_mapping.cc:300] delta norm: 0.00576905, 0.157497
+I1227 12:37:09.457602 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37578 effect num : 400
+I1227 12:37:09.457942 17165 laser_mapping.cc:410] get cloud at 1722373625.705, latest imu: 1722373625.8
+I1227 12:37:09.461496 17165 laser_mapping.cc:300] delta norm: 0.00411941, 0.154339
+I1227 12:37:09.461560 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 417 Map grid num: 37589 effect num : 372
+I1227 12:37:09.461565 17165 laser_mapping.cc:372] LIO: create kf 193, state:   18.5114 0.0169647   0.28656, kf opt pose:    18.4536 0.00409384  0.0945968, lio pose:   18.5114 0.0169647   0.28656, time: 1722373625.8
+I1227 12:37:09.461588 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.461591 17165 loop_closing.cc:230] lc: get kf 193 candi: 0
+I1227 12:37:09.466027 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.466080 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.466414 17165 laser_mapping.cc:410] get cloud at 1722373625.805, latest imu: 1722373625.9
+I1227 12:37:09.469617 17165 laser_mapping.cc:300] delta norm: 0.00853163, 0.179645
+I1227 12:37:09.469678 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 37601 effect num : 376
+I1227 12:37:09.470026 17165 laser_mapping.cc:410] get cloud at 1722373625.905, latest imu: 1722373626
+I1227 12:37:09.473763 17165 laser_mapping.cc:300] delta norm: 0.0091565, 0.198834
+I1227 12:37:09.473824 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 423 Map grid num: 37607 effect num : 390
+I1227 12:37:09.474159 17165 laser_mapping.cc:410] get cloud at 1722373626.005, latest imu: 1722373626.1
+I1227 12:37:09.477849 17165 laser_mapping.cc:300] delta norm: 0.00516969, 0.202537
+I1227 12:37:09.477912 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 419 Map grid num: 37611 effect num : 381
+I1227 12:37:09.478238 17165 laser_mapping.cc:410] get cloud at 1722373626.105, latest imu: 1722373626.2
+I1227 12:37:09.481279 17165 laser_mapping.cc:300] delta norm: 0.00628581, 0.206558
+I1227 12:37:09.481345 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 420 Map grid num: 37618 effect num : 387
+I1227 12:37:09.481673 17165 laser_mapping.cc:410] get cloud at 1722373626.205, latest imu: 1722373626.3
+I1227 12:37:09.485359 17165 laser_mapping.cc:300] delta norm: 0.00642566, 0.207073
+I1227 12:37:09.485422 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 425 Map grid num: 37624 effect num : 392
+I1227 12:37:09.485771 17165 laser_mapping.cc:410] get cloud at 1722373626.305, latest imu: 1722373626.4
+I1227 12:37:09.488780 17165 laser_mapping.cc:300] delta norm: 0.00576292, 0.160212
+I1227 12:37:09.488845 17165 laser_mapping.cc:313] [ mapping ]: In num: 434 down 426 Map grid num: 37636 effect num : 384
+I1227 12:37:09.488850 17165 laser_mapping.cc:372] LIO: create kf 194, state:    20.584 0.0134041  0.282903, kf opt pose:      20.5262 -0.000645322    0.0975369, lio pose:    20.584 0.0134041  0.282903, time: 1722373626.4
+I1227 12:37:09.488874 17165 loop_closing.cc:258] skip because last loop kf: 182
+I1227 12:37:09.488876 17165 loop_closing.cc:230] lc: get kf 194 candi: 0
+I1227 12:37:09.493780 17165 loop_closing.cc:692] loop outliers: 0/8
+I1227 12:37:09.493806 17165 loop_closing.cc:705] optimize finished, loops: 8/8
+I1227 12:37:09.494107 17165 bag_io.cc:36] bag /tmp/datasets/bag_lidar_gap_6s finished.
+I1227 12:37:09.494549 17165 loop_closing.cc:322] lc candi: 1
+I1227 12:37:09.494554 17165 loop_closing.cc:350] aligning 98 with 194
+I1227 12:37:09.551852 17165 loop_closing.cc:336] candi 98, 194 s: 3.6425
+I1227 12:37:09.551873 17165 loop_closing.cc:343] success: 1/1
+I1227 12:37:09.560321 17165 loop_closing.cc:692] loop outliers: 0/9
+I1227 12:37:09.560352 17165 loop_closing.cc:705] optimize finished, loops: 9/9 (final polish)
+I1227 12:37:09.560385 17165 console.cc:363] Saving map: /tmp/maps/map_lid6
+I1227 12:37:09.560525 17165 laser_mapping.cc:783] kf 0, pose:  0.0097278 0.00338031   0.252593
+I1227 12:37:09.560570 17165 laser_mapping.cc:783] kf 1, pose:    2.1828 0.0300186  0.342578
+I1227 12:37:09.560606 17165 laser_mapping.cc:783] kf 2, pose:   4.43171 0.0223494   0.33164
+I1227 12:37:09.560635 17165 laser_mapping.cc:783] kf 3, pose:   6.65661 0.0153987  0.322694
+I1227 12:37:09.560671 17165 laser_mapping.cc:783] kf 4, pose:  8.90582 0.020511 0.309446
+I1227 12:37:09.560702 17165 laser_mapping.cc:783] kf 5, pose:   11.1485 0.0167247  0.309398
+I1227 12:37:09.560751 17165 laser_mapping.cc:783] kf 6, pose:   13.3774 0.0143805   0.32217
+I1227 12:37:09.560784 17165 laser_mapping.cc:783] kf 7, pose:  15.6296 0.023128 0.295167
+I1227 12:37:09.560827 17165 laser_mapping.cc:783] kf 8, pose:     17.852 0.00361316   0.284991
+I1227 12:37:09.560858 17165 laser_mapping.cc:783] kf 9, pose:    20.0914 0.00733692   0.281771
+I1227 12:37:09.560887 17165 laser_mapping.cc:783] kf 10, pose:   20.6391 0.0180056  0.286245
+I1227 12:37:09.560937 17165 laser_mapping.cc:783] kf 11, pose:  20.8274 0.157934 0.290267
+I1227 12:37:09.560967 17165 laser_mapping.cc:783] kf 12, pose:  20.9253 0.427694 0.295297
+I1227 12:37:09.560998 17165 laser_mapping.cc:783] kf 13, pose:  20.9439  2.51998 0.295067
+I1227 12:37:09.561028 17165 laser_mapping.cc:783] kf 14, pose:  20.9371  4.61615 0.305577
+I1227 12:37:09.561079 17165 laser_mapping.cc:783] kf 15, pose:  20.9428  6.71142 0.315213
+I1227 12:37:09.561107 17165 laser_mapping.cc:783] kf 16, pose:  20.9519  8.79477 0.333369
+I1227 12:37:09.561138 17165 laser_mapping.cc:783] kf 17, pose:  20.9589  10.9093 0.344183
+I1227 12:37:09.561167 17165 laser_mapping.cc:783] kf 18, pose:  20.9506  13.0172 0.355666
+I1227 12:37:09.561198 17165 laser_mapping.cc:783] kf 19, pose:  20.9546  15.1133 0.377616
+I1227 12:37:09.561228 17165 laser_mapping.cc:783] kf 20, pose:  20.9539  17.2083 0.387178
+I1227 12:37:09.561257 17165 laser_mapping.cc:783] kf 21, pose:  20.9498  19.3093 0.394771
+I1227 12:37:09.561287 17165 laser_mapping.cc:783] kf 22, pose:  20.9511  21.4146 0.423647
+I1227 12:37:09.561318 17165 laser_mapping.cc:783] kf 23, pose:  20.9546  23.5104 0.442993
+I1227 12:37:09.561348 17165 laser_mapping.cc:783] kf 24, pose:  20.9535  25.6001 0.445636
+I1227 12:37:09.561378 17165 laser_mapping.cc:783] kf 25, pose:  20.9463  27.7098 0.466275
+I1227 12:37:09.561407 17165 laser_mapping.cc:783] kf 26, pose:  20.9489  29.8115 0.485828
+I1227 12:37:09.561436 17165 laser_mapping.cc:783] kf 27, pose:  20.9513  31.9078 0.498031
+I1227 12:37:09.561466 17165 laser_mapping.cc:783] kf 28, pose:  20.9557   34.004 0.520222
+I1227 12:37:09.561539 17165 laser_mapping.cc:783] kf 29, pose:  20.9465  36.1097 0.537041
+I1227 12:37:09.561570 17165 laser_mapping.cc:783] kf 30, pose:  20.9413  38.2116 0.554556
+I1227 12:37:09.561601 17165 laser_mapping.cc:783] kf 31, pose:  20.9466  40.2968 0.853051
+I1227 12:37:09.561631 17165 laser_mapping.cc:783] kf 32, pose: 20.8463 42.1921 1.26277
+I1227 12:37:09.561661 17165 laser_mapping.cc:783] kf 33, pose:  19.949 44.1466 1.66092
+I1227 12:37:09.561691 17165 laser_mapping.cc:783] kf 34, pose:  19.065   46.07 1.99248
+I1227 12:37:09.561734 17165 laser_mapping.cc:783] kf 35, pose: 18.1475 48.0423  2.2476
+I1227 12:37:09.561765 17165 laser_mapping.cc:783] kf 36, pose: 17.2624 49.9786   2.418
+I1227 12:37:09.561795 17165 laser_mapping.cc:783] kf 37, pose: 16.3596 51.9382 2.49531
+I1227 12:37:09.561826 17165 laser_mapping.cc:783] kf 38, pose: 15.4689  53.883 2.46676
+I1227 12:37:09.561858 17165 laser_mapping.cc:783] kf 39, pose: 14.9041 54.9302 2.41653
+I1227 12:37:09.561889 17165 laser_mapping.cc:783] kf 40, pose: 14.4577  55.145 2.40599
+I1227 12:37:09.561920 17165 laser_mapping.cc:783] kf 41, pose: 12.4628 55.8076  2.3668
+I1227 12:37:09.561949 17165 laser_mapping.cc:783] kf 42, pose: 10.4611 56.4697 2.30085
+I1227 12:37:09.561980 17165 laser_mapping.cc:783] kf 43, pose: 8.46386 57.1382 2.23428
+I1227 12:37:09.562008 17165 laser_mapping.cc:783] kf 44, pose: 6.46139 57.8059  2.1669
+I1227 12:37:09.562038 17165 laser_mapping.cc:783] kf 45, pose: 4.46412  58.475  2.0777
+I1227 12:37:09.562067 17165 laser_mapping.cc:783] kf 46, pose: 2.47317 59.1381 1.98765
+I1227 12:37:09.562095 17165 laser_mapping.cc:783] kf 47, pose: 0.457446  59.8106  1.88661
+I1227 12:37:09.562125 17165 laser_mapping.cc:783] kf 48, pose: -0.0446504    59.9167    1.86911
+I1227 12:37:09.562155 17165 laser_mapping.cc:783] kf 49, pose: -0.537188   59.8155   1.88618
+I1227 12:37:09.562184 17165 laser_mapping.cc:783] kf 50, pose: -2.54199  59.1534  2.00571
+I1227 12:37:09.562215 17165 laser_mapping.cc:783] kf 51, pose:  -4.525 58.4887 2.10783
+I1227 12:37:09.562245 17165 laser_mapping.cc:783] kf 52, pose: -6.52882  57.8203  2.20024
+I1227 12:37:09.562296 17165 pointcloud_utils.cc:98] VoxelGrid used sparse 64-bit indices: leaf=0.1, input=434, output=434
+I1227 12:37:09.562302 17165 laser_mapping.cc:783] kf 53, pose: -18.1659  48.2467  2.36599
+I1227 12:37:09.562331 17165 laser_mapping.cc:783] kf 54, pose: -19.0444  46.3448  2.09639
+I1227 12:37:09.562362 17165 laser_mapping.cc:783] kf 55, pose: -19.9501  44.3758  1.78248
+I1227 12:37:09.562408 17165 laser_mapping.cc:783] kf 56, pose: -20.8519  42.4367  1.38021
+I1227 12:37:09.562786 17165 laser_mapping.cc:783] kf 57, pose: -21.0554  41.5795  1.18781
+I1227 12:37:09.562830 17165 laser_mapping.cc:783] kf 58, pose: -21.0502  39.5166 0.730998
+I1227 12:37:09.562865 17165 laser_mapping.cc:783] kf 59, pose: -21.0625  37.3989 0.599766
+I1227 12:37:09.562898 17165 laser_mapping.cc:783] kf 60, pose: -21.0549  35.3108 0.554612
+I1227 12:37:09.562934 17165 laser_mapping.cc:783] kf 61, pose: -21.0573  33.2084 0.536591
+I1227 12:37:09.562968 17165 laser_mapping.cc:783] kf 62, pose: -21.0689  31.1179 0.491436
+I1227 12:37:09.563002 17165 laser_mapping.cc:783] kf 63, pose: -21.0702  29.0188 0.467336
+I1227 12:37:09.563035 17165 laser_mapping.cc:783] kf 64, pose: -21.0752  26.9129 0.443903
+I1227 12:37:09.563069 17165 laser_mapping.cc:783] kf 65, pose: -21.0776  24.8091 0.404909
+I1227 12:37:09.563103 17165 laser_mapping.cc:783] kf 66, pose: -21.0819  22.7278 0.389092
+I1227 12:37:09.563135 17165 laser_mapping.cc:783] kf 67, pose: -21.0765  20.6069 0.358021
+I1227 12:37:09.563167 17165 laser_mapping.cc:783] kf 68, pose: -21.0858   18.521 0.342328
+I1227 12:37:09.563202 17165 laser_mapping.cc:783] kf 69, pose: -21.0861  16.4279 0.311823
+I1227 12:37:09.563235 17165 laser_mapping.cc:783] kf 70, pose: -21.0935  14.3171 0.291339
+I1227 12:37:09.563267 17165 laser_mapping.cc:783] kf 71, pose: -21.0861  12.2237 0.263322
+I1227 12:37:09.563300 17165 laser_mapping.cc:783] kf 72, pose:  -21.099  10.1176 0.239721
+I1227 12:37:09.563333 17165 laser_mapping.cc:783] kf 73, pose:  -21.105  8.02372 0.215915
+I1227 12:37:09.563369 17165 laser_mapping.cc:783] kf 74, pose: -21.1094  5.92618 0.189479
+I1227 12:37:09.563400 17165 laser_mapping.cc:783] kf 75, pose: -21.1007  3.81748 0.168619
+I1227 12:37:09.563432 17165 laser_mapping.cc:783] kf 76, pose: -21.1114  1.72738 0.159891
+I1227 12:37:09.563465 17165 laser_mapping.cc:783] kf 77, pose: -21.0087 0.194077 0.134396
+I1227 12:37:09.563498 17165 laser_mapping.cc:783] kf 78, pose:  -20.8235 0.0472384  0.143613
+I1227 12:37:09.563532 17165 laser_mapping.cc:783] kf 79, pose:  -20.5508 0.0292085  0.136689
+I1227 12:37:09.563565 17165 laser_mapping.cc:783] kf 80, pose:  -18.3134 0.0348486  0.133036
+I1227 12:37:09.563598 17165 laser_mapping.cc:783] kf 81, pose: -16.0865 0.040671 0.126685
+I1227 12:37:09.563632 17165 laser_mapping.cc:783] kf 82, pose:  -13.8357 0.0289268    0.1348
+I1227 12:37:09.563666 17165 laser_mapping.cc:783] kf 83, pose:   -11.593 0.0283324  0.143206
+I1227 12:37:09.563699 17165 laser_mapping.cc:783] kf 84, pose:  -9.34869 0.0218393  0.135923
+I1227 12:37:09.563741 17165 laser_mapping.cc:783] kf 85, pose:    -7.116 0.0282517  0.139399
+I1227 12:37:09.563774 17165 laser_mapping.cc:783] kf 86, pose:  -4.86592 0.0204432  0.142005
+I1227 12:37:09.563809 17165 laser_mapping.cc:783] kf 87, pose:  -2.63064 0.0276878  0.143374
+I1227 12:37:09.563843 17165 laser_mapping.cc:783] kf 88, pose: -0.378701 0.0194106  0.125578
+I1227 12:37:09.563875 17165 laser_mapping.cc:783] kf 89, pose:    1.85606 0.00962598   0.135144
+I1227 12:37:09.563910 17165 laser_mapping.cc:783] kf 90, pose:   4.10364 0.0267905  0.126455
+I1227 12:37:09.563942 17165 laser_mapping.cc:783] kf 91, pose:  6.33247 0.013047 0.126588
+I1227 12:37:09.563977 17165 laser_mapping.cc:783] kf 92, pose:   8.57661 0.0115846  0.118493
+I1227 12:37:09.564008 17165 laser_mapping.cc:783] kf 93, pose:    10.8232 0.00746395   0.106393
+I1227 12:37:09.564041 17165 laser_mapping.cc:783] kf 94, pose:    13.0612 0.00696866   0.112502
+I1227 12:37:09.564076 17165 laser_mapping.cc:783] kf 95, pose:    15.3048 0.00546661    0.09872
+I1227 12:37:09.564109 17165 laser_mapping.cc:783] kf 96, pose:    17.5417 0.00547139    0.10108
+I1227 12:37:09.564142 17165 laser_mapping.cc:783] kf 97, pose:   19.7898 0.0106533 0.0936491
+I1227 12:37:09.564173 17165 laser_mapping.cc:783] kf 98, pose:   20.6244 0.0265107 0.0934052
+I1227 12:37:09.564205 17165 laser_mapping.cc:783] kf 99, pose:   20.8094  0.162494 0.0865788
+I1227 12:37:09.564239 17165 laser_mapping.cc:783] kf 100, pose:   20.9124  0.447273 0.0848338
+I1227 12:37:09.564283 17165 laser_mapping.cc:783] kf 101, pose:  20.9196   2.5245 0.116156
+I1227 12:37:09.564316 17165 laser_mapping.cc:783] kf 102, pose:  20.9173  4.61498 0.153311
+I1227 12:37:09.564350 17165 laser_mapping.cc:783] kf 103, pose:  20.9162  6.71361 0.160945
+I1227 12:37:09.564383 17165 laser_mapping.cc:783] kf 104, pose:  20.9176  8.81086 0.202751
+I1227 12:37:09.564419 17165 laser_mapping.cc:783] kf 105, pose:  20.9235  10.9119 0.223775
+I1227 12:37:09.564451 17165 laser_mapping.cc:783] kf 106, pose:  20.9285  13.0194 0.255324
+I1227 12:37:09.564484 17165 laser_mapping.cc:783] kf 107, pose:  20.9312  15.1226 0.268648
+I1227 12:37:09.564517 17165 laser_mapping.cc:783] kf 108, pose:  20.9331  17.2128 0.298893
+I1227 12:37:09.564553 17165 laser_mapping.cc:783] kf 109, pose:   20.931  19.3196 0.328572
+I1227 12:37:09.564586 17165 laser_mapping.cc:783] kf 110, pose:  20.9431  21.4144 0.348225
+I1227 12:37:09.564620 17165 laser_mapping.cc:783] kf 111, pose:  20.9285  23.5172 0.378346
+I1227 12:37:09.564651 17165 laser_mapping.cc:783] kf 112, pose:  20.9329  25.6185 0.400848
+I1227 12:37:09.564687 17165 laser_mapping.cc:783] kf 113, pose:  20.9444  27.6995 0.424319
+I1227 12:37:09.565446 17165 laser_mapping.cc:783] kf 114, pose:  20.9336  29.8166 0.454696
+I1227 12:37:09.565496 17165 laser_mapping.cc:783] kf 115, pose:  20.9462  31.9027 0.475086
+I1227 12:37:09.565531 17165 laser_mapping.cc:783] kf 116, pose:  20.9402   34.008 0.505486
+I1227 12:37:09.565564 17165 laser_mapping.cc:783] kf 117, pose: 20.9445  36.121 0.51808
+I1227 12:37:09.565599 17165 laser_mapping.cc:783] kf 118, pose:  20.9566  38.2016 0.539056
+I1227 12:37:09.565635 17165 laser_mapping.cc:783] kf 119, pose:  20.9473  40.3116 0.857181
+I1227 12:37:09.565668 17165 laser_mapping.cc:783] kf 120, pose: 20.8454 42.2039 1.26457
+I1227 12:37:09.565701 17165 laser_mapping.cc:783] kf 121, pose: 19.9563 44.1438 1.65021
+I1227 12:37:09.565752 17165 laser_mapping.cc:783] kf 122, pose:  19.056 46.0956 1.99418
+I1227 12:37:09.565788 17165 laser_mapping.cc:783] kf 123, pose: 18.1585 48.0406 2.23974
+I1227 12:37:09.565824 17165 laser_mapping.cc:783] kf 124, pose: 17.2612 49.9922 2.40552
+I1227 12:37:09.565856 17165 laser_mapping.cc:783] kf 125, pose: 16.3522 51.9326 2.48157
+I1227 12:37:09.565891 17165 laser_mapping.cc:783] kf 126, pose: 15.4551 53.8866 2.45086
+I1227 12:37:09.565924 17165 laser_mapping.cc:783] kf 127, pose: 14.8944  54.933 2.39022
+I1227 12:37:09.565959 17165 laser_mapping.cc:783] kf 128, pose: 14.4566 55.1542 2.36569
+I1227 12:37:09.565991 17165 laser_mapping.cc:783] kf 129, pose: 12.4707 55.8071 2.31578
+I1227 12:37:09.566025 17165 laser_mapping.cc:783] kf 130, pose: 10.4659 56.4732 2.24201
+I1227 12:37:09.566061 17165 laser_mapping.cc:783] kf 131, pose: 8.45337 57.1519 2.16713
+I1227 12:37:09.566094 17165 laser_mapping.cc:783] kf 132, pose: 6.45415 57.8174 2.07986
+I1227 12:37:09.566128 17165 laser_mapping.cc:783] kf 133, pose: 4.46967  58.492 1.98246
+I1227 12:37:09.566160 17165 laser_mapping.cc:783] kf 134, pose: 2.47388 59.1512 1.86881
+I1227 12:37:09.566195 17165 laser_mapping.cc:783] kf 135, pose: 0.463262  59.8176  1.76542
+I1227 12:37:09.566231 17165 laser_mapping.cc:783] kf 136, pose: -0.0396941    59.9245    1.74628
+I1227 12:37:09.566262 17165 laser_mapping.cc:783] kf 137, pose: -0.53375  59.8264  1.75355
+I1227 12:37:09.566295 17165 laser_mapping.cc:783] kf 138, pose: -2.53086  59.1647   1.8563
+I1227 12:37:09.566329 17165 laser_mapping.cc:783] kf 139, pose: -4.52515  58.4963  1.95598
+I1227 12:37:09.566360 17165 laser_mapping.cc:783] kf 140, pose: -6.53536  57.8239  2.03648
+I1227 12:37:09.566396 17165 laser_mapping.cc:783] kf 141, pose: -8.5385  57.166 2.11806
+I1227 12:37:09.566428 17165 laser_mapping.cc:783] kf 142, pose: -10.5376  56.4951  2.18478
+I1227 12:37:09.566460 17165 laser_mapping.cc:783] kf 143, pose: -12.542 55.8262 2.25432
+I1227 12:37:09.566494 17165 laser_mapping.cc:783] kf 144, pose: -14.5357  55.1629  2.29896
+I1227 12:37:09.566527 17165 laser_mapping.cc:783] kf 145, pose: -14.9901  54.9369  2.32173
+I1227 12:37:09.566576 17165 laser_mapping.cc:783] kf 146, pose: -15.2439  54.5588  2.34535
+I1227 12:37:09.566608 17165 laser_mapping.cc:783] kf 147, pose: -16.1425  52.6132  2.41515
+I1227 12:37:09.566642 17165 laser_mapping.cc:783] kf 148, pose: -17.0462  50.6693  2.37653
+I1227 12:37:09.566679 17165 laser_mapping.cc:783] kf 149, pose: -17.951 48.7202 2.24866
+I1227 12:37:09.566710 17165 laser_mapping.cc:783] kf 150, pose: -18.8438  46.7777  2.02768
+I1227 12:37:09.566754 17165 laser_mapping.cc:783] kf 151, pose: -19.7472  44.8278  1.73098
+I1227 12:37:09.566789 17165 laser_mapping.cc:783] kf 152, pose: -20.6546  42.8762  1.36463
+I1227 12:37:09.566823 17165 laser_mapping.cc:783] kf 153, pose: -21.0218  41.9343  1.16942
+I1227 12:37:09.566859 17165 laser_mapping.cc:783] kf 154, pose: -21.0541  39.9199 0.732485
+I1227 12:37:09.566891 17165 laser_mapping.cc:783] kf 155, pose: -21.0679  37.8259 0.517489
+I1227 12:37:09.566923 17165 laser_mapping.cc:783] kf 156, pose: -21.0554  35.7273  0.50924
+I1227 12:37:09.566958 17165 laser_mapping.cc:783] kf 157, pose: -21.0614  33.6342 0.484479
+I1227 12:37:09.566991 17165 laser_mapping.cc:783] kf 158, pose: -21.0629   31.533 0.478456
+I1227 12:37:09.567025 17165 laser_mapping.cc:783] kf 159, pose: -21.0641  29.4335  0.45993
+I1227 12:37:09.567058 17165 laser_mapping.cc:783] kf 160, pose: -21.0657  27.3412  0.44416
+I1227 12:37:09.567091 17165 laser_mapping.cc:783] kf 161, pose: -21.0778  25.2285 0.430631
+I1227 12:37:09.567123 17165 laser_mapping.cc:783] kf 162, pose: -21.0785  23.1266 0.407969
+I1227 12:37:09.567157 17165 laser_mapping.cc:783] kf 163, pose: -21.0782  21.0393 0.386682
+I1227 12:37:09.567191 17165 laser_mapping.cc:783] kf 164, pose: -21.0763  18.9277 0.364637
+I1227 12:37:09.567224 17165 laser_mapping.cc:783] kf 165, pose: -21.0837  16.8384  0.35362
+I1227 12:37:09.567255 17165 laser_mapping.cc:783] kf 166, pose: -21.0862  14.7352 0.327956
+I1227 12:37:09.567291 17165 laser_mapping.cc:783] kf 167, pose: -21.0805  12.6279  0.29982
+I1227 12:37:09.567323 17165 laser_mapping.cc:783] kf 168, pose: -21.0847  10.5365 0.273646
+I1227 12:37:09.567356 17165 laser_mapping.cc:783] kf 169, pose:  -21.085  8.42974 0.249073
+I1227 12:37:09.567390 17165 laser_mapping.cc:783] kf 170, pose: -21.0865  6.33625 0.227586
+I1227 12:37:09.567422 17165 laser_mapping.cc:783] kf 171, pose: -21.0939  4.22722 0.216268
+I1227 12:37:09.567456 17165 laser_mapping.cc:783] kf 172, pose: -21.0934  2.14389 0.192845
+I1227 12:37:09.567488 17165 laser_mapping.cc:783] kf 173, pose:  -20.983 0.201763 0.157858
+I1227 12:37:09.567520 17165 laser_mapping.cc:783] kf 174, pose:   -20.797 0.0523239  0.149131
+I1227 12:37:09.567554 17165 laser_mapping.cc:783] kf 175, pose:  -20.5301 0.0339756   0.14612
+I1227 12:37:09.567588 17165 laser_mapping.cc:783] kf 176, pose: -18.3091 0.038753 0.151217
+I1227 12:37:09.567621 17165 laser_mapping.cc:783] kf 177, pose:  -16.0612 0.0318985  0.146511
+I1227 12:37:09.567653 17165 laser_mapping.cc:783] kf 178, pose:  -13.8278 0.0322799  0.148732
+I1227 12:37:09.567687 17165 laser_mapping.cc:783] kf 179, pose:  -11.5752 0.0281321   0.13595
+I1227 12:37:09.567730 17165 laser_mapping.cc:783] kf 180, pose:  -9.34915 0.0215796  0.125038
+I1227 12:37:09.567764 17165 laser_mapping.cc:783] kf 181, pose:  -7.10216 0.0157879   0.14199
+I1227 12:37:09.567795 17165 laser_mapping.cc:783] kf 182, pose:  -4.86576 0.0245505   0.11739
+I1227 12:37:09.567829 17165 laser_mapping.cc:783] kf 183, pose:  -2.62767 0.0278137  0.130135
+I1227 12:37:09.567862 17165 laser_mapping.cc:783] kf 184, pose: -0.377535  0.024511  0.115497
+I1227 12:37:09.567898 17165 laser_mapping.cc:783] kf 185, pose:   1.63735 0.0107453  0.113448
+I1227 12:37:09.567929 17165 laser_mapping.cc:783] kf 186, pose:   3.75058 0.0105111  0.103889
+I1227 12:37:09.567961 17165 laser_mapping.cc:783] kf 187, pose:   5.84432 0.0107234 0.0975847
+I1227 12:37:09.567994 17165 laser_mapping.cc:783] kf 188, pose:   7.94826 0.0132892  0.103764
+I1227 12:37:09.568027 17165 laser_mapping.cc:783] kf 189, pose:    10.0516 0.00105773   0.105347
+I1227 12:37:09.568061 17165 laser_mapping.cc:783] kf 190, pose:    12.1501 0.00789348  0.0920927
+I1227 12:37:09.568104 17165 laser_mapping.cc:783] kf 191, pose:   14.2529  0.014453 0.0856605
+I1227 12:37:09.568137 17165 laser_mapping.cc:783] kf 192, pose:     16.3441 -0.00829524   0.0963923
+I1227 12:37:09.568172 17165 laser_mapping.cc:783] kf 193, pose:    18.458 0.0014753 0.0908108
+I1227 12:37:09.568205 17165 laser_mapping.cc:783] kf 194, pose:      20.531 -0.00359389    0.093275
+I1227 12:37:09.587318 17165 pointcloud_utils.cc:98] VoxelGrid used sparse 64-bit indices: leaf=0.1, input=84555, output=68950
+I1227 12:37:09.587477 17165 laser_mapping.cc:797] global map: 68950
+I1227 12:37:09.589651 17165 tiled_map.cc:41] map is saved to /tmp/maps/map_lid6, sz: 3
+I1227 12:37:09.619342 17165 global_localization.cc:117] Saved 195 mapping views for global initialization
+I1227 12:37:09.619362 17165 console.cc:363] map saved: /tmp/maps/map_lid6
+I1227 12:37:09.619844 17165 run_slam_offline.cc:60] done
+I1227 12:37:09.619856 17165 slam.cc:147] SLAM input: lidar=1203, imu=25300
+I1227 12:37:09.620240 17165 laser_mapping.h:54] laser mapping deconstruct

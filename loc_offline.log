@@ -1,0 +1,10 @@
+Detailed log: /work/ws_cand/log/lightning-20261227-123612-17073
+Lightning-LM | Localization offline | starting | 0 s | Hz (wall): LiDAR 0.0 | IMU 0.0 | LIO 0.0   received 0/0 | LIO updates 0 | matches 0/0 | warnings 0 | errors 0
+[INFO] [1798374972.770692448] [rosbag2_storage]: Opened database '/tmp/datasets/gt_2lap_3d_loop/gt_2lap_3d_loop_0.db3' for READ_ONLY.
+WARNING: smoother motion is too large: 0.408581
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+WARNING: NDT match rejected: confidence=0.891735, converged=1
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434) [81 occurrences]
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434) [120 occurrences total]
+WARNING: NDT match rejected: confidence=0.787735, converged=1 [2 occurrences total]
+Lightning-LM | Localization offline | stopped | 8 s | Hz (wall): LiDAR 154.1 | IMU 3084.5 | LIO 153.9   received 1264/25300 | LIO updates 1262 | matches 632/632 | score 2.98 accepted | Map xyz 20.57 0.00 0.29 m | warnings 123 | errors 0 | WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)

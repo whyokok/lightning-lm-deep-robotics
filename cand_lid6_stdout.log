@@ -1,0 +1,9 @@
+Detailed log: /work/ws_cand/log/lightning-20261227-123704-17165
+Lightning-LM | Mapping offline | starting | 0 s | Hz (wall): LiDAR 0.0 | IMU 0.0 | LIO 0.0   received 0/0 | LIO updates 0 | keyframes 0 | points 0 / matched 0 | warnings 0 | errors 0
+[INFO] [1798375024.433297091] [rosbag2_storage]: Opened database '/tmp/datasets/bag_lidar_gap_6s/bag_lidar_gap_6s_0.db3' for READ_ONLY.
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+ERROR: 检测到雷达断流，时长：6.07
+Saving map: /tmp/maps/map_lid6
+map saved: /tmp/maps/map_lid6
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434) [113 occurrences total]
+Lightning-LM | Mapping offline | stopped | 5 s | Hz (wall): LiDAR 231.4 | IMU 4865.5 | LIO 231.0   received 1203/25300 | LIO updates 1201 | keyframes 195 | points 426 / matched 384 | LIO xyz 20.58 0.01 0.28 m | warnings 113 | errors 1 | WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)

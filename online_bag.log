@@ -1,0 +1,9 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1798374984.487283829] [rosbag2_storage]: Opened database '/tmp/datasets/gt_2lap_3d_loop/gt_2lap_3d_loop_0.db3' for READ_ONLY.
+[INFO] [1798374984.487337941] [rosbag2_player]: Set rate to 1
+[INFO] [1798374984.491461448] [rosbag2_player]: Adding keyboard callbacks.
+[INFO] [1798374984.491518503] [rosbag2_player]: Press SPACE for Pause/Resume
+[INFO] [1798374984.491527293] [rosbag2_player]: Press CURSOR_RIGHT for Play Next Message
+[INFO] [1798374984.491533767] [rosbag2_player]: Press CURSOR_UP for Increase Rate 10%
+[INFO] [1798374984.491539484] [rosbag2_player]: Press CURSOR_DOWN for Decrease Rate 10%
+[INFO] [1798374984.491924177] [rosbag2_storage]: Opened database '/tmp/datasets/gt_2lap_3d_loop/gt_2lap_3d_loop_0.db3' for READ_ONLY.
+[INFO] [1798375006.240618588] [rclcpp]: signal_handler(SIGINT/SIGTERM)

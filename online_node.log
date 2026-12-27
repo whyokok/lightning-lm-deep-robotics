@@ -1,0 +1,13 @@
+Detailed log: /work/ws_cand/log/lightning-20261227-123621-17101
+Lightning-LM | Mapping online | waiting for LiDAR | 0 s | Hz (wall): LiDAR 0.0 | IMU 0.0 | LIO 0.0   received 0/0 | LIO updates 0 | keyframes 0 | points 0 / matched 0 | warnings 0 | errors 0
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+Lightning-LM | Mapping online | mapping | 10 s | Hz (wall): LiDAR 6.8 | IMU 137.8 | LIO 6.6   received 68/1378 | LIO updates 66 | keyframes 6 | points 424 / matched 325 | LIO xyz 11.99 0.02 0.31 m | warnings 2 | errors 0 | WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434) [7 occurrences]
+Lightning-LM | Mapping online | mapping | 20 s | Hz (wall): LiDAR 10.0 | IMU 200.0 | LIO 10.0   received 168/3378 | LIO updates 166 | keyframes 26 | points 427 / matched 313 | LIO xyz 20.96 28.57 0.45 m | warnings 12 | errors 0 | WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434) [13 occurrences]
+Saving map: ./data/online_1x_map/
+map saved: ./data/online_1x_map/
+Lightning-LM | Mapping online | mapping | 30 s | Hz (wall): LiDAR 4.9 | IMU 97.2 | LIO 4.9   received 217/4350 | LIO updates 215 | keyframes 34 | points 424 / matched 348 | LIO xyz 19.28 45.67 1.87 m | warnings 17 | errors 0 | WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+[INFO] [1798375011.843320326] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434) [17 occurrences total]
+Lightning-LM | Mapping online | stopped | 30 s | Hz (wall): LiDAR 0.0 | IMU 0.0 | LIO 0.0   received 217/4350 | LIO updates 215 | keyframes 34 | points 424 / matched 348 | LIO xyz 19.28 45.67 1.87 m | warnings 17 | errors 0 | WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)

@@ -1,0 +1,17 @@
+Detailed log: /work/ws_cand/log/lightning-20261227-123653-17141
+Lightning-LM | Mapping offline | starting | 0 s | Hz (wall): LiDAR 0.0 | IMU 0.0 | LIO 0.0   received 0/0 | LIO updates 0 | keyframes 0 | points 0 / matched 0 | warnings 0 | errors 0
+[INFO] [1798375013.558914381] [rosbag2_storage]: Opened database '/tmp/datasets/bag_imu_gap_6s/bag_imu_gap_6s_0.db3' for READ_ONLY.
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+ERROR: LiDAR synchronization queue overflow: check IMU input and timestamps
+ERROR: 检测到雷达断流，时长：3.1
+WARNING: No point, skip this scan!
+WARNING: IMU gap detected (dt=3.005s); skipping gap integration and resuming from post-gap IMU stream
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434) [78 occurrences]
+Lightning-LM | Mapping offline | mapping | 10 s | Hz (wall): LiDAR 125.1 | IMU 2381.9 | LIO 115.7   received 1251/23820 | LIO updates 1157 | keyframes 186 | points 422 / matched 382 | LIO xyz -27.05 8.74 -2.01 m | warnings 151 | errors 32 | WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
+Saving map: /tmp/maps/map_imu6
+map saved: /tmp/maps/map_imu6
+ERROR: 检测到雷达断流，时长：3.1 [2 occurrences total]
+ERROR: LiDAR synchronization queue overflow: check IMU input and timestamps [30 occurrences total]
+WARNING: No point, skip this scan! [30 occurrences total]
+WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434) [120 occurrences total]
+Lightning-LM | Mapping offline | stopped | 10 s | Hz (wall): LiDAR 34.5 | IMU 740.2 | LIO 37.1   received 1264/24099 | LIO updates 1171 | keyframes 188 | points 420 / matched 382 | LIO xyz -23.78 5.07 -2.16 m | warnings 151 | errors 32 | WARNING: Recovered RoboSense header loop-back scan (header_dt=-0.03s -> recovered_dt=0.1s, pts=434)
